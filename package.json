@@ -1,0 +1,6 @@
+{
+  "name": "aura-origins-player-wiki",
+  "private": true,
+  "scripts": { "build": "node tools/build.cjs" },
+  "devDependencies": { "marked": "17.0.5" }
+}

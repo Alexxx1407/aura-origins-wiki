@@ -1,6 +1,6 @@
 # Aura Origins Player Wiki
 
-**Alpha 2 · Minecraft Java 1.21.1 · NeoForge**
+**v1.0 · Minecraft Java 1.21.1 · NeoForge**
 
 ![The front entrance of Wellston High in Aura Origins](images/hero.jpg)
 
@@ -10,7 +10,7 @@ Awaken your ability, find your way through Wellston and take on raids with frien
 
 | Guide | What you’ll find |
 | --- | --- |
-| [Getting started](Getting-started.md) | Install Alpha 2, awaken and use your first skill. |
+| [Getting started](Getting-started.md) | Install v1.0, awaken and use your first skill. |
 | [Ability directory](Abilities.md) | Look up every family, its six skill slots and its alternate techniques. |
 | [Combat and copying](Combat-and-copying.md) | Aim, charge, guard and use Aura Manipulation or Channel Master. |
 | [Wellston](Wellston.md) | Read the map, track a quest and recognize the school, hospital and mall. |

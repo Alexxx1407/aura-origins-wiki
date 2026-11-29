@@ -23,7 +23,7 @@ Open **K → Settings → Audio**. Lower **Aura activation and shutdown** to sof
 
 ## Captions and visual comfort
 
-Turn on **Show Subtitles** in Minecraft’s **Music & Sounds** settings for captions on supported sounds. Alpha 2 includes English and French captions for the remastered sounds.
+Turn on **Show Subtitles** in Minecraft’s **Music & Sounds** settings for captions on supported sounds. v1.0 includes English and French captions for the remastered sounds.
 
 Open **K → Settings → Visuals** to choose between the restrained **Canon** aura and the more detailed **Cinematic** aura. Both appear immediately when you press **R**. The mod also offers impact-effect and injury-visual settings for your own client.
 

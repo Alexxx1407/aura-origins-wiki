@@ -2,17 +2,17 @@
 
 Start in Wellston, awaken your first ability and take one tracked quest. You can do all three before joining a raid.
 
-## Install Alpha 2
+## Install v1.0
 
 | Component | Version for this release |
 | --- | --- |
 | Minecraft | Java Edition **1.21.1**, with **Java 21** |
-| Mod loader | **NeoForge 21.1.265**, the build used to verify Alpha 2 |
-| Aura Origins | `auraorigins-1.0.0-alpha.2.jar` |
+| Mod loader | **NeoForge 21.1.265** |
+| Aura Origins | `auraorigins-1.0.jar` |
 | Required libraries | **GeckoLib 4.9.3** and **Player Animation Library 1.1.6** for NeoForge and Minecraft 1.21.1 |
 
 1. Install NeoForge for Minecraft 1.21.1 and launch its profile once. [NeoForge downloads](https://neoforged.net/)
-2. Place the Alpha 2 JAR and both library JARs in that instance’s `mods` folder. In multiplayer, install the same versions on the server and on every player’s client. [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) · [Player Animation Library](https://www.curseforge.com/minecraft/mc-mods/player-animation-library)
+2. Place `auraorigins-1.0.jar` and both library JARs in that instance’s `mods` folder. In multiplayer, install the same versions on the server and on every player’s client. [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) · [Player Animation Library](https://www.curseforge.com/minecraft/mc-mods/player-animation-library)
 3. Launch the NeoForge profile. In single-player, create a world with the **unOrdinary** preset to explore the generated city. On a server, join its Wellston world.
 
 ## Awaken and cast

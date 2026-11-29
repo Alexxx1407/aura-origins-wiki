@@ -6,6 +6,8 @@ There are three ways to take on a major fight in Wellston. Choose a **raid** fro
 
 ## Take a party into a raid
 
+Looking for teammates? [Join the Aura Origins Discord](https://discord.gg/URM2F8Bk7P) and post your trial and difficulty in `#raid-finder`.
+
 1. Open **K → Raids → Party**. The leader invites an online player. Each invitation names its sender and stays open for one minute.
 2. In **Raids**, the leader selects a trial and difficulty. Check the boss, recommended level and reward preview. For an early run, try **Light Trial** against Evie or **Needle Examination** against Lin on **Story**.
 3. Start the raid. Solo players enter immediately when eligible. For a party, every other member must accept the ready check within one minute. A decline or an expired check leaves the group outside. If someone is under attack or in another encounter, regroup before starting again.

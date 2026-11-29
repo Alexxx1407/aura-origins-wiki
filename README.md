@@ -6,7 +6,7 @@
 
 Awaken your ability, find your way through Wellston and take on raids with friends. This player wiki covers the 30 ability families and the world they share in **Aura Origins**, a Minecraft RPG inspired by *unOrdinary*.
 
-**[Read the illustrated wiki](https://alexxx1407.github.io/aura-origins-wiki/)** · [Start playing](Getting-started.md)
+**[Read the illustrated wiki](https://alexxx1407.github.io/aura-origins-wiki/)** · [Start playing](Getting-started.md) · [Join the Aura Origins Discord](https://discord.gg/URM2F8Bk7P)
 
 | Guide | What you’ll find |
 | --- | --- |

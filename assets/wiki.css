@@ -47,6 +47,8 @@ button{cursor:pointer}
 .hero p{color:#e0e9df;font-size:clamp(16px,1.25vw,19px);line-height:1.57;max-width:31ch}
 .start{display:inline-flex;text-decoration:none;align-items:center;gap:24px;padding:9px 18px 10px;color:#243626;background:var(--gold);border-radius:4px;font-size:19px;font-weight:bold;margin-top:24px}
 .start:hover{background:#ffe09b}
+.hero-actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px}
+.hero-actions .community-link{color:#f8f7ec;font-weight:600}
 .arrow{font-family:var(--body);font-weight:400;line-height:1}
 .hero small{display:block;color:#c0d3c6;font-size:12px;margin-top:20px}
 .hero small span{padding:0 5px}

@@ -16,7 +16,7 @@ Find your family below. Each row lists its six default techniques in key order, 
 | **Explosion** | Blast an area or concentrate the pressure into a breach.<br>Burst Pellet · Airburst · Breach Palm · Split Charge · Compression Bomb · Detonation Bloom |
 | **Hydrofreeze** | Freeze water into projectiles and solid ice. The original kit also includes Water Form.<br>Ice Splinter · Rime Burst · Ice Edge · Glacier Lance · Pressure Glacier · Glacial Crown |
 | **Particles** | Shape red fragments into arrows, rising stakes, a grasp or a giant striking hand.<br>Particle Arrows · Particle Stake Eruption · Particle Fist · Particle Grasp · Giant Particle Hand · Particle Dominion |
-| **Illumination** | Use focused light for attacks or switch techniques to light a route.<br>Light Pin · Focal Flash · Flare Palm · Collimated Ray · Flare Seed · Prism Flare |
+| **Illumination** | Focal Flash outlines targets. Looking into its light can briefly blind them. Original techniques can light a route.<br>Light Pin · Focal Flash · Flare Palm · Collimated Ray · Flare Seed · Prism Flare |
 
 ## Close combat and movement
 
@@ -87,3 +87,7 @@ In Minecraft's **Options → Controls → Key Binds**, assign a key to **Switch 
 
 
 [Learn to aim, charge and copy abilities →](Combat-and-copying.md)
+
+## Try a build in the ability lab
+
+A single-player creative host or a server operator in Creative can run `/aura test`. Search for a family, inspect its six skills, enter a test level and choose **Start test**. The lab has a target for real casts. Press **R** to activate your test character. Run `/aura test return` to restore your original character and location.

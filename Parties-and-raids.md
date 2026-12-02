@@ -1,6 +1,6 @@
 # Parties, raids and bosses
 
-There are three ways to take on a major fight in Wellston. Choose a **raid** from the character menu, follow a named boss’s **portal** to its chamber, or travel to a **legendary field event** and fight in the Overworld.
+There are three ways to take on a major fight in Wellston. Choose a **raid** from the character menu, follow a named boss’s **portal** to its chamber, or accept an invitation to a **legendary field event** and fight in the Overworld.
 
 ![Interior of the laboratory during the Security Perimeter raid](images/raid.jpg)
 
@@ -36,8 +36,21 @@ Open **M → People** to find an available named boss and track the marker. At t
 
 Open **K → Journal → World Events**. Select an incident for its threat, location, recommended level, suggested party and objective. **Track** adds a destination to the HUD and map. An **orange mountain** marks a legendary threat.
 
-A server-wide warning gives you **30 seconds** before a legendary boss deploys under default settings. Travel directly to the marked field. The fight takes place there, so other players can arrive and join. Damage, effective healing, shielding, control and objective actions can qualify you for personal rewards. A spectator watching from the edge earns no participation credit.
+Open the server-wide invitation to see the boss, ability, level and location. Accept to join staging. The first arrival starts a 30-second countdown. If you fall during the encounter, you respawn at staging with brief protection. On completion, participants return to city spawn. Damage, effective healing, shielding and objective actions can qualify for personal rewards.
 
 The terrain gives each encounter a different approach. Bracken Meadow has boulders beside a footpath, Northwatch Proving Ground has broken walls along its training lanes, and Cairn Hollow has a gravel wash beneath a wooded slope. For local Spectre or EMBER operations, you first need to discover the covert site before its Journal entry appears.
+
+## Raid supply rolls
+
+Before entering, inspect guaranteed rewards and odds for each difficulty. During a raid, open chat and click **Possible Rewards** beside the objective. All 18 raids award Combat XP and personal supply rolls.
+
+| Difficulty | Combat XP | Extra rolls per eligible player |
+| --- | ---: | ---: |
+| Story | 35 | 1 |
+| Standard | 75 | 2 |
+| Veteran | 140 | 2 |
+| Nightmare | 240 | 3 |
+
+Nightmare raid completions are the exclusive source of Legendary Ability Roll Tokens.
 
 [Wiki home](README.md) · [Wellston map and school life](Wellston.md) · [Combat and copying](Combat-and-copying.md)

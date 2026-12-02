@@ -17,7 +17,7 @@ For an incident beyond town, use **K → Journal → World Events → Track**. T
 
 | Place | What to look for | Why visit |
 | --- | --- | --- |
-| **Wellston High** | The school marker at the north end of the central greenway. In a newly generated v1.0 city, its south gate is at X 24, Z 63. | Enter the main hall for the school rankings. The training court is east of the courtyard. |
+| **Wellston High** | The school marker at the north end of the central greenway. In a newly generated v1.1 city, its south gate is at X 24, Z 63. | Enter the main hall for the school rankings. The training court is east of the courtyard. |
 | **Kovoro Mall** | The shopping district south of the greenway, marked **Kovoro Mall** on the map. | A destination for shopping objectives and a useful turning point when crossing central Wellston. |
 | **Hospital** | The hospital symbol on the eastern side of town, near X 159, Z 96. | Head here for the city’s medical services. The school also has its own infirmary. |
 | **Wellston Jail** | The jail symbol marks the entrance recorded for your world. | Find the Authority detention site directly from the map. |
@@ -33,6 +33,12 @@ Visit the school and open **K → Journal → Wellston Rankings**. The entrance-
 - **Help a classmate.** Witnessed disputes offer several responses, including mediation, protecting a student and reporting the incident to nearby staff. During club hours, enrolled students can help a nearby classmate from the school Journal in **Safe House Room 224**, upstairs at X 53, Y 71, Z −20.
 - **Challenge a Royal.** The default roster starts with Arlo as King, Remi as Queen, Blyke as Jack and Seraphina as Ace. Each office has its own eligibility rules. Read your standing before seeking a title match. A sanctioned win over the current holder transfers the title.
 
-**Playing an older world?** The city map follows the generator saved with that world. The campus coordinates above describe a new v1.0 **unOrdinary** world. Earlier worlds keep their original street plan and campus.
+**Playing an older world?** The city map follows the generator saved with that world. The campus coordinates above describe a new v1.1 **unOrdinary** world. Earlier worlds keep their original street plan and campus.
+
+## On campus in 1.1
+
+Look for science benches, geography tables and literature shelves in classrooms. The library has a returns desk, and the dining hall has a tray pickup and kitchen stations. Newly generated campus entrances have paired doors hinged at their outside edges. Fresh residential lots can include neighborhood parks. Existing builds are preserved.
+
+Shop staff stay at their assigned counters during work. The hospital staff have stable treatment stations. Winning a ranked school duel against a stronger student earns additional recognition for each full level of difference, up to three extra points.
 
 [Wiki home](README.md) · [Parties, raids and bosses](Parties-and-raids.md)

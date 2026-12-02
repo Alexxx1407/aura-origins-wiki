@@ -53,3 +53,15 @@ Channel Master reconstructs an ability from a library. With the default open-lib
 For example, equipping a **3.0** channel costs **8.8 aura**. Equipping a **6.0** channel costs **14.8 aura**. A reconstruction at **6.0 or above** unlocks all six of that family’s skills, including its signature. Below 6.0, individual unlocks apply. Cast costs, cooldowns and skill conditions still apply at every level.
 
 At **95% mastery**, you can retain another channel if you have a free active slot. Select an already-retained family to equip it. Compatible retained pairs can use **Master Channel Convergence** in the sixth slot. The library lets you switch that slot back to the selected family’s signature.
+
+## Stagger, wounds and skill gates
+
+You can keep charging through bleeding and glancing hits. A strong direct impact can break the charge. After an impact stagger ends, ordinary combat staggers have a 16-tick recovery window. Dedicated Heavy Punch still uses **J**.
+
+Wound location, severity, treatment, Recovery and Defense affect blood loss. Treat penetrating and vascular wounds first. Recovery of 8.0 or higher gradually repairs non-amputation injuries. A missing limb still requires the Limb Restoration Catalyst.
+
+A technique can require both Mastery and actual level. Look at its unlock level on the skill page. Weaker families can complete their kits within their own potential. High-tier signatures generally open at 5.0 or later, and God-tier signatures generally require 6.0 or later.
+
+## Automatic High-tier traits
+
+Barrier gains physical durability with its aura lowered. Time Manipulation improves dodge opportunities, and Energy Discharge supports gradual recovery. A native High-tier Lightning user senses powered redstone automatically, typically around 20 blocks away at level 5.0. **H** makes a deliberate reading. Server configuration can adjust the maximum sensory radius and automatic electrical messages. High-tier Aura Manipulation can sense nearby active auras without a manual scan.

@@ -39,3 +39,11 @@ There are **100 tiers** per cycle, or **50,000 pass XP** from start to finish. D
 | Tier **100** | One of eight Legendary Signature garments, including the Wellston Sovereign Coat and Royal Vanguard Jacket. |
 
 Use **Claim All** in the pass to collect unlocked rewards. The cycle rotates after two hours of active play. Earned, unclaimed rewards go to your pass inbox. At tier 100, you can start the next cycle immediately for free. Optional Premium unlocks a second reward track and carries across cycles.
+
+## Roll guarantees and aura capacity
+
+Each token tracks its own streak. Basic guarantees at least 5.0 by roll 50. High guarantees at least 5.0 by roll 25 and keeps a naturally rolled 6.0+ result. Legendary guarantees at least 8.0 by roll 10. Roll values are natural potential. A freshly awakened character starts at actual level 0.1.
+
+Your current level drives your aura reserve. Higher levels and suitable ability attributes support progressively longer fights. A garment marked +200 Aura Capacity adds 200 usable aura. Your charge percentage carries across equipment changes. Vanity slots are cosmetic.
+
+When the free ten-minute booster is ready, choose **Claim & Roll** or **Later**. Open **K → Journal → Quests → Claim All Rewards** to collect completed quests together. Check your reward inbox for overflow.

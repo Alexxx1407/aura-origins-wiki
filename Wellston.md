@@ -4,6 +4,12 @@
 
 ![Wellston’s in-game map with the school, hospital, jail, Kovoro Mall and downtown leaderboard marked](images/wellston-map.jpg)
 
+## Challenging a named student
+
+The open-world campus uses a fixed school-era roster. John is 7.5, Seraphina is 8.0 and Arlo is 6.3. Approach a student or use the school board to challenge them. A warning appears if they are two full levels or more above you. You can still accept. A Royal title requires qualification.
+
+John needs nearby active abilities to build a copy set. Arlo has natural Defense with his Barrier down. Seraphina can stop time and recover recent injuries. A school resident who returns after a defeat remembers earlier encounters.
+
 ## Find the next street for a quest
 
 1. Open **K → Journal → Quests**, select an available quest and choose **Track**.

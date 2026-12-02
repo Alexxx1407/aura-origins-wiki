@@ -91,3 +91,5 @@ In Minecraft's **Options → Controls → Key Binds**, assign a key to **Switch 
 ## Try a build in the ability lab
 
 A single-player creative host or a server operator in Creative can run `/aura test`. Search for a family, inspect its six skills, enter a test level and choose **Start test**. The lab has a target for real casts. Press **R** to activate your test character. Run `/aura test return` to restore your original character and location.
+
+![Selecting Lightning and a test level in the ability lab](images/ability-lab.png)

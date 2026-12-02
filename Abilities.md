@@ -61,6 +61,18 @@ Find your family below. Each row lists its six default techniques in key order, 
 | **Lightning Master** | An original, player-exclusive storm ability. Its wind, rain and storm zones have their own skill set.<br>Thunderlance · Stormbreaker · Lightning Flashstep · Storm Dominion · Heaven’s Judgment · Eye of the Tempest |
 | **Pure Gravity** | An original, player-exclusive gravity ability. Dominion presses targets down. Collapse draws the area inward.<br>Gravitational Lance · Gravity Dominion · Gravity Crush · Singularity Shot · Gravitational Ascension · Absolute Gravitational Collapse |
 
+## Reading skill effects
+
+**Focal Flash** sends a fan of narrow rays into the point you aim at. Look away to avoid blindness or break line of sight to avoid the outline. **Momentum Hook** begins with a push off the ground. Its strike lands two ticks later from the caster’s new position.
+
+![Focal Flash outlining a target seen by a second player](images/focal-flash.webp)
+
+![A grounded Momentum Hook stepping into contact](images/momentum-hook.webp)
+
+**Threadshot** leaves three fine threads where it hits. **Sightline Dart** gives its caster a brief prediction of the struck target’s movement. Taking cover breaks the prediction. **Healing** sends light from the healer to the patient. **Regeneration** shows the treatment on the caster’s own body.
+
+Binding Thicket pulls nearby targets inward. Old-Growth Stand gives a stronger slow to enemies standing on the ground, while Glacial Crown adds freezing to enemies susceptible to cold.
+
 ## Original Techniques
 
 In Minecraft's **Options → Controls → Key Binds**, assign a key to **Switch offensive / original techniques**. Use it between casts to switch sets. Healing and Regeneration always use their restorative techniques.

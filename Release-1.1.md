@@ -11,6 +11,15 @@
 - Illumination’s **Focal Flash** outlines exposed enemies and can blind those looking into it. Speed’s **Momentum Hook** carries a grounded caster into the strike. High-tier Lightning automatically detects powered redstone across a useful distance.
 - Creative hosts and Creative server operators can run **`/aura test`** to search all 30 abilities, pick a test level and try real skills on a target. **`/aura test return`** restores your character and location.
 
+## Skill visuals and combat feedback
+
+- **Illumination · Focal Flash (C)** focuses narrow rays into a brief white-gold flash. Exposed enemies gain an outline. Enemies looking into the flash also suffer blindness. The flash deals zero direct damage.
+- **Speed · Momentum Hook (V)** leaves two short heel streaks as you push off. The hook lands two ticks later from your new position. A target that sidesteps can escape the hit. In the air, the hook strikes immediately.
+- **Needles · Threadshot (X)** leaves three fine threads at the point of impact. **Flash Forward · Sightline Dart (X)** marks the hit with targeting brackets and gives its caster a brief reading of the target’s movement while they remain in sight.
+- **Healing and Regeneration** show where treatment lands. Healing sends a pulse from hand to patient. Regeneration closes stitches on the caster, and Set Bone forms a three-sided splint around the treated area.
+- **Conjure: Vines · Binding Thicket** draws enemies toward its center. **Botanist · Old-Growth Stand** slows grounded enemies more strongly. **Hydrofreeze · Glacial Crown** builds up freezing on targets susceptible to cold.
+- **Channel Master** shows the selected reconstruction at the hand. A needle fan, overlapping stone plates, focused energy, a shield facet and branching electricity distinguish the five native shortcuts.
+
 ## World events, bosses and raids
 
 - Wellston events wait for players to arrive. Minor, medium and major incidents run on separate schedules. Encounters pause when the area empties. Look for **Boundary Dispute** and **Rogue at the Crossing**.

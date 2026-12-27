@@ -1,50 +1,81 @@
 # Exploring Wellston
 
-**Press M to open the city map.** For a first walk, start at Wellston High’s south gate, turn toward the central greenway, then follow it south to Kovoro Mall. The school, greenway and mall form a useful line to get your bearings before exploring the side streets.
+**Start at the school entrance.** Pick a request from the board, help a student and return the signed paper to the red box. You can earn Wellston reputation before your first ranked duel. For school standings, press **K → Activities → Wellston Rankings**.
 
-![Wellston’s in-game map with the school, hospital, jail, Kovoro Mall and downtown leaderboard marked](images/wellston-map.jpg)
+![Wellston High and the courtyard outside the main doors](images/295/campus.jpg)
 
-## Challenging a named student
+## Find a quest and follow the GPS
 
-The open-world campus uses a fixed school-era roster. John is 7.5, Seraphina is 8.0 and Arlo is 6.3. Approach a student or use the school board to challenge them. A warning appears if they are two full levels or more above you. You can still accept. A Royal title requires qualification.
+1. Open **K → Journal → Quests → All Quests**. Filter by the reward you want or search by contact, quest name or objective.
+2. Select a quest and choose **Route** when a destination is available. Use **Pin** to keep an objective on the HUD.
+3. Press **M** to inspect the route. Scroll to zoom, drag to pan and right-click to pin your own destination. Use **People** for named characters. Close the map to follow the guidance on the ground.
+4. If the route is missing, open **Quests → Tracker**. Check **Markers on** and the individual quest's visibility. **Restore hidden** brings back hidden objectives and muted markers. **Clear route** removes guidance and leaves quest progress intact.
 
-John needs nearby active abilities to build a copy set. Arlo has natural Defense with his Barrier down. Seraphina can stop time and recover recent injuries. A school resident who returns after a defeat remembers earlier encounters.
+For a live incident, choose **K → Activities → World Events** and track it. A [boss chamber](Parties-and-raids.md#named-boss-chambers) has its own menu entry.
 
-## Find the next street for a quest
+## Use the school request board
 
-1. Open **K → Journal → Quests**, select an available quest and choose **Track**.
-2. Press **M**. Your marker is **white**, the objective is **gold**, and a shared party waypoint is **teal**. Inside the surveyed city, the route follows the streets toward the destination.
-3. Scroll up over a junction to zoom in there. Hold the left mouse button and drag to follow the route. The **+** and **−** buttons also change the zoom. The crosshair button recenters the map on you in Wellston.
-4. Close the map with **M**. The HUD keeps your objective and direction in view. Once you finish the task, return to its Journal entry to claim any available reward.
+Approach the physical board at the Wellston entrance in Survival, outside combat. Leave one inventory slot free. The six pins along the top open individual sheets. The red box below accepts finished work.
 
-For an incident beyond town, use **K → Journal → World Events → Track**. The dotted line beyond the surveyed streets gives you a direction across open country. Use ridgelines, paths and the terrain around the marker to choose your approach.
+- **Take a request.** Read the task and reward, then choose **Sign & take paper**. You can hold one active request. Open notices have a signing deadline. Once signed, the paper stays valid until you finish.
+- **Find the next case.** Right-click with your paper on campus, day or night. Select **Start this case** when offered, then follow the marker. Finish any other active campus incident first. If the marker needs room, move onto open ground.
+- **Collect.** When the paper says **Complete**, right-click the red box at the board. Student Affairs pays you when you file the paper.
+- **Lost the paper?** Return to the board and choose **Replace lost paper**. The original becomes invalid.
 
-## City landmarks
+### Four requests to try
 
-| Place | What to look for | Why visit |
+| Paper | How to finish |
+| --- | --- |
+| Hall patrol | Stop two separate bullying incidents. Follow the second marker after resolving the first. |
+| Missing property | Question the witness, check the marked cache and return the bag. |
+| Training partner | Finish one training bout. Either result counts. |
+| Turf War logistics | Mark both practice lanes or finish a two-student drill. This request is for practice. To play against another school, [organize a Turf War](#organize-a-turf-war). |
+
+![A Hall patrol request with progress, a GPS shortcut and the return reward](images/295/quest.jpg)
+
+## Earn combat points and reputation
+
+| Goal | What counts |
+| --- | --- |
+| **School rank** | Verified ability level comes first, then combat points and wins. Use **Get assessed** on campus with at least 25% aura. Reassess after your level increases. |
+| **Combat points** | Choose **Official challenge** on a student's profile at lunch or after classes on a weekday. Check the point preview. Friendly bouts and training give zero combat points. |
+| **Wellston reputation** | Answer requests, heal or rescue students and win scoring duels. This school score caps at 30. |
+| **Faction reputation** | Work for your group or contribute to a raid or world boss fight. [See the career guide](Factions.md) |
+
+A ranked victory can earn up to 30 combat points. Repeat wins over the same rival within one game day pay half, then a quarter, then zero. Beating someone more than two full levels below you gives no points. Pick another opponent if the preview says zero. A scoring win also gives two respect and two to five recognition, depending on spectators.
+
+![School standings appear on the board inside the main entrance](images/295/hall.jpg)
+
+## Become King, Queen, Jack or Ace
+
+Select a seat in **Wellston Rankings** to see its current holder and a personal checklist. If you opted out, use **Join competition**. You need to represent Wellston and have no other Royal seat for the usual challenge route.
+
+| Seat | Competitive standing | Other requirements |
 | --- | --- | --- |
-| **Wellston High** | The school marker at the north end of the central greenway. In a newly generated v1.1 city, its south gate is at X 24, Z 63. | Enter the main hall for the school rankings. The training court is east of the courtyard. |
-| **Kovoro Mall** | The shopping district south of the greenway, marked **Kovoro Mall** on the map. | A destination for shopping objectives and a useful turning point when crossing central Wellston. |
-| **Hospital** | The hospital symbol on the eastern side of town, near X 159, Z 96. | Head here for the city’s medical services. The school also has its own infirmary. |
-| **Wellston Jail** | The jail symbol marks the entrance recorded for your world. | Find the Authority detention site directly from the map. |
-| **Civic plaza** | The gold podium in Central Wellston. | Select the podium or the map’s **Leaderboard** button for server rankings. **Back** restores your previous map view. |
+| King or Queen | Top 10 and 3 scoring wins | Choose **Seek King** or **Seek Queen**, earn 7 recognition and get within 1.0 level of the holder or higher. |
+| Jack | Top 10 and 2 scoring wins | Earn 4 respect to seek a King or Queen nomination. Reach at least the holder's level minus 1.5. |
+| Ace | Top 3 and 5 scoring wins | Reach level 6.0 or higher and be no more than 0.5 below the holder. |
 
-For a named character, open **People** on the map. Select their entry, check its status and use **Track** when available. A named boss encounter leads to a portal in Wellston. [Entering a boss chamber](Parties-and-raids.md#named-boss-chambers)
+For an occupied seat, open the holder's profile and win a scoring **Challenge for title**. For an empty seat, check the displayed level requirement, which can reflect the last holder. Visit campus at lunch or after class on a weekday and use **Claim vacant seat** when qualified.
 
-## School life
+**Already King?** Use **Set Jack** in Wellston Rankings, search for a player or NPC, select the student and confirm **Set Jack**. You can do this from anywhere. Choose an enrolled competitor who holds no other Royal office and isn't dueling.
 
-Visit the school and open **K → Journal → Wellston Rankings**. The entrance-hall board and the Journal show the same standings. **Strength ranking** orders students by their current ability level. **Competitive standing** records sanctioned results, with a bonus point for defeating a higher-level opponent.
+## Organize a Turf War
 
-- **Take a bout.** On weekdays, eligible students can approach during lunch or after classes. Read the challenger’s ability and level before accepting. Both fighters go to the training court for a refereed, nonlethal match. Leaving the court voids the result.
-- **Help a classmate.** Witnessed disputes offer several responses, including mediation, protecting a student and reporting the incident to nearby staff. During club hours, enrolled students can help a nearby classmate from the school Journal in **Safe House Room 224**, upstairs at X 53, Y 71, Z −20.
-- **Challenge a Royal.** The default roster starts with Arlo as King, Remi as Queen, Blyke as Jack and Seraphina as Ace. Each office has its own eligibility rules. Read your standing before seeking a title match. A sanctioned win over the current holder transfers the title.
+1. Open **Wellston Rankings → Turf Wars → Organize**. Choose a rival academy and **Individual** or **Royal team**. Individual opponents must hold the same office.
+2. The King chooses **Organize match**. A Queen, Jack or Ace can use **Ask the King**. The King can approve the proposal from anywhere.
+3. For a Wellston team match, put the participating Royals in the organizer's [party](Parties-and-raids.md#get-your-party-ready). Available party members who hold Jack, Queen or Ace join automatically for their matchups. An NPC can fill an offline Royal's place. Check **Teams** before starting.
+4. The organizer and anyone who joins manually must gather within **45 blocks** of the court center shown in Turf Wars. Stay in the party. The organizer selects **Start match**. Automatically enrolled teammates travel at the start.
 
-**Playing an older world?** The city map follows the generator saved with that world. The campus coordinates above describe a new v1.1 **unOrdinary** world. Earlier worlds keep their original street plan and campus.
+Only the current pair fights. Bouts are nonlethal. Healing support can activate Healing, stand within three blocks of an injured teammate and choose **Treat teammate** between rounds. Other students can **Spectate**. During a match, press **]** to cycle the scoreboard and **Shift + ]** to open Turf Wars with the default bindings.
 
-## On campus in 1.1
+## After school
 
-Look for science benches, geography tables and literature shelves in classrooms. The library has a returns desk, and the dining hall has a tray pickup and kitchen stations. Newly generated campus entrances have paired doors hinged at their outside edges. Fresh residential lots can include neighborhood parks. Existing builds are preserved.
+- **Read the news.** Pick up the latest Wellston Daily from the public box by the school or open **K → Journal → Daily Newspaper**. Search past issues by name, faction or event.
+- **Find a home.** In **K → World → Home**, browse properties by district and choose **Route home** to inspect one. Owners can rearrange furnishings, manage guest keys and collect home deliveries.
+- **Explore the city.** Open **World → Casinos** for a route to the door or **World → Server rankings** to compare players. Check **Journal → Social journal** for your contacts.
+- **Check the consequences.** Witnesses can report crimes. The [Authorities](Factions.md#wanted-players-and-public-reputation) use sightings to look for wanted players. A newspaper story and a live sighting are different kinds of information.
 
-Shop staff stay at their assigned counters during work. The hospital staff have stable treatment stations. Winning a ranked school duel against a stronger student earns additional recognition for each full level of difference, up to three extra points.
+![School rankings and the Turf Wars report in the Wellston Daily](images/295/news.jpg)
 
-[Wiki home](README.md) · [Parties, raids and bosses](Parties-and-raids.md)
+[Wiki home](README.md) · [Factions](Factions.md) · [Parties and raids](Parties-and-raids.md)

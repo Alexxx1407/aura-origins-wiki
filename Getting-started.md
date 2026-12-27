@@ -1,45 +1,54 @@
 # Getting started
 
-Start in Wellston, awaken your first ability and take one tracked quest. You can do all three before joining a raid.
+Start with the **unOrdinary** world preset. Press **K** to open your profile, **R** to activate your ability and **X** to try your first move. You can play solo or join friends on a server.
 
-## Install v1.1
+## Install on Minecraft Java 1.21.1
 
-| Component | Version for this release |
-| --- | --- |
-| Minecraft | Java Edition **1.21.1**, with **Java 21** |
-| Mod loader | **NeoForge 21.1.267** |
-| Aura Origins | `auraorigins-1.1.jar` |
-| Client and server libraries | **GeckoLib 4.9.3** and **Player Animation Library 1.1.6** for NeoForge and Minecraft 1.21.1 |
-| Additional client library | **Proscenium 0.3.0**, project **1838044**, file **9914633** |
+Use **Java 21**. Back up your world before upgrading. Choose one column and download every file for **Minecraft 1.21.1** and the **same loader**.
 
-1. Install NeoForge for Minecraft 1.21.1 and launch its profile once. [NeoForge downloads](https://neoforged.net/)
-2. Put Aura Origins, GeckoLib and Player Animation Library in the server and client `mods` folders. Also install Proscenium on every client, including single-player installations. [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) · [Player Animation Library](https://www.curseforge.com/minecraft/mc-mods/player-animation-library) · [Proscenium 0.3.0](https://www.curseforge.com/minecraft/mc-mods/proscenium/files/9914633)
-3. Launch the NeoForge profile. In single-player, create a world with the **unOrdinary** preset to explore the generated city. On a server, join its Wellston world.
+| Install | NeoForge | Fabric |
+| --- | --- | --- |
+| Loader | [NeoForge](https://neoforged.net/) 21.1.267 or later in 21.1 | [Fabric Loader](https://fabricmc.net/use/installer/) 0.18.6 or newer |
+| API | Included with the loader | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) 0.116.19 or newer for 1.21.1 |
+| Mod | [Aura Origins files](https://www.curseforge.com/minecraft/mc-mods/aura-origins/files/all) · 2.9.5 NeoForge | [Aura Origins files](https://www.curseforge.com/minecraft/mc-mods/aura-origins/files/all) · 2.9.5 Fabric |
+| Animations | [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) 4.9.3+ in 4.x | Same version for Fabric |
+| Player movement | [Player Animation Library](https://www.curseforge.com/minecraft/mc-mods/player-animation-library) 1.1.6+ in 1.x | Same version for Fabric |
+| Client interface | [Proscenium](https://www.curseforge.com/minecraft/mc-mods/proscenium) 0.9.0 | Proscenium 0.9.0 for Fabric |
 
-## Awaken and cast
+Put the matching JARs in the profile’s **mods** folder. Remove the older copy of Aura Origins when updating. For multiplayer, keep the same mod version and loader on the server and each client. Install Proscenium on the clients only, including single-player installations.
 
-Open your character profile with **K** and choose **Awaken ability**. The first roll guarantees at least **5.0 natural potential**. Your actual level starts at **0.1**, with your first technique available. Check your ability page to see when each later technique unlocks.
+## Find the school
 
-Press **R** to activate your aura. It appears immediately and plays one short sound. Press **F5** with Minecraft’s default controls to see it in third person. Aim and use **X** to try your first technique. Press **R** again to dismiss the aura.
+Create a world with the **unOrdinary** preset or join a server running the city. Press **M** to see where you are. Look for the brick entrance with the green Wellston sign. Inside, the rankings board shows who holds the top places in the school.
 
-## Track your first destination
+![The Wellston sign above the school entrance](images/295/school.jpg)
 
-Open **K → Journal**, select an available quest with a destination and choose **Track**. Press **M** to open the map. Scroll over the streets to zoom in, then follow the route toward the marked destination. [Wellston map guide](Wellston.md)
+**Before your first fight** · The game applies Extreme injury visuals each time you enter a world or join a server. For less graphic effects, open **K → Settings → Blood & injuries → Blood, Injuries & Gore** and choose **Disabled** or **Minimal**. See [visuals, motion and sound](Audio-and-settings.md).
+
+## Try a technique
+
+Open **K** and choose **Awaken ability** if prompted. Your first roll gives at least **5.0 natural potential** on default settings. Your current level starts at **0.1**. Open **Abilities** to check your next unlock.
+
+1. Find an open space away from bystanders. Press **R**. Use **F5** for a third-person view of your aura.
+2. Aim and tap **X**. If the skill supports charging, hold the key and release it. Watch the aura cost and cooldown.
+3. Press **R** again to deactivate. **Y** controls Show Aura separately. Projecting pressure can affect weaker characters around you.
+
+![Lightning at level 0.1 with a natural ceiling of 6.0 and the first skill unlocked](images/295/profile.jpg)
+
+## Pick a first objective
+
+Try the [school request board](Wellston.md#use-the-school-request-board) for reputation or [Light Trial](Parties-and-raids.md#start-with-light-trial) for a first raid. Press **K** and search for a feature by name with **Ctrl + F**. Use **Quests → All Quests** to find objectives by reward. Pick **Route** and close the map to follow the arrows on the ground.
 
 ## Default controls
 
 | Input | Action |
 | --- | --- |
-| **K** | Open the character profile, Journal, raids and settings |
-| **M** | Open the Wellston map |
-| **R** | Activate or dismiss your aura |
-| **X · C · V · B · N** | Use skill slots one through five |
-| **Shift + N** | Use your signature technique when unlocked |
-| **Hold G** | Guard until released |
-| **J** | Heavy Punch |
-| **H** | Focus or open the relevant aura-copy controls |
-| **U** | Open the Wellston Battle Pass |
+| **K** · **M** · **U** | Open the Aura menu, city map or Battle Pass |
+| **R** · **Y** | Activate your ability or project pressure |
+| **X · C · V · B · N** | Cast skills one through five |
+| **Shift + N** | Cast your signature when unlocked |
+| **G** · **Z** · **J** | Hold guard, dodge with movement or throw a heavy punch |
+| **H** | Open Ability Focus or your copy controls |
+| **O** | Attempt an eligible finisher with your weapon holstered |
 
-To change a binding, open **Minecraft Options → Controls → Key Binds** and look for **Aura Origins**.
-
-[Ability directory](Abilities.md) · [Combat and copying](Combat-and-copying.md) · [Wiki home](README.md)
+If a key does nothing, check **Minecraft Options → Controls → Key Binds → Aura Origins** for conflicts. For a locked skill, check the [ability directory](Abilities.md) and [progression](Progression.md). For a weapon, check [Arsenal controls](Arsenal.md#draw-switch-and-attack).

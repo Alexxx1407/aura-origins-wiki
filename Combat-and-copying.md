@@ -2,66 +2,121 @@
 
 [Wiki home](README.md) · [Ability directory](Abilities.md)
 
-Press **R** to activate your aura while moving. Once the server accepts the toggle, your aura appears and its activation cue plays. Aim with the crosshair and use one of your unlocked skills. Press **R** again to end the active state.
+Press **R** to activate your aura. Aim with the crosshair and try **X**. If your first move works but the next one stays locked, check your current level and mastery in **K**. A high potential roll gives you room to grow. You still need to learn the moves.
 
 ## Default combat controls
 
 | Input | Action |
 | --- | --- |
-| **X**, **C**, **V**, **B**, **N** | Use one of the five main skill slots. Their roles depend on the ability. |
-| **Shift + N** | Use the sixth slot, your signature. |
-| **G** | Hold to guard. Release to lower your guard. |
-| **J** | Commit to a Heavy Punch in your aim direction. |
-| **H** | Open Ability Focus. A Lightning user can sense current, a healer can examine wounds, and copy users open their selection screen. |
-| **K** | Open the menu. Under **Stats → Ability**, inspect each skill’s unlock, aura cost, cooldown and hold behavior. |
+| **R** | Activate your ability or lower your aura. You can move while active. |
+| **X**, **C**, **V**, **B**, **N** | Cast a main skill. Hold a chargeable move and release to commit. |
+| **Shift + N** | Cast your signature, the sixth skill. |
+| **G** | Hold to guard. Face the incoming attack. |
+| **Z** + movement | Dodge in a direction. |
+| **J** | Throw a Heavy Punch or perform a drawn weapon’s heavy attack. |
+| **O** | Tap once to attempt a finisher against an eligible target in reach. |
+| **H** | Open Ability Focus. Copy users get their sampling or channel screen here. |
+| **Y** | Show Aura. Toggle pressure by default, or select hold input in settings. |
+| **K** | Open your character profile to inspect skills and progression. |
 
-You can rebind these in Minecraft’s **Options → Controls → Key Binds**. Seventeen ability families also have a **Switch offensive / original techniques** control. Assign a key there and use it between casts. The [ability directory](Abilities.md#original-techniques) lists both sets.
+Change bindings in **Options → Controls → Key Binds**. The **Switch offensive / original techniques** action starts unbound. Give it a key to unlock quick switching for [17 families](Abilities.md#original-techniques). When a weapon is drawn, **Left Alt** changes the first four skill keys to [weapon techniques](Arsenal.md).
 
 ## Aiming, charging and guard
 
-**Hold for aim or power.** With ordinary Lightning or Time Manipulation, you can hold any of the six inputs while moving and aim until release. Lightning’s **Overcurrent Bolt** buys extra charge in stages. Holding **Electric Touch** lets you line up the melee strike. Particles and Minefield also spend extra aura to strengthen a held skill. Your skill panel shows which behavior applies.
+A tap can be enough to interrupt a nearby opponent. Hold a shot if a wider attack or extra range is worth the aura. Some skills let you aim longer without gaining extra power. Look at the skill description before committing your reserves. A heavy impact can interrupt a charge.
 
-**Read the space around a target.** Ordinary Lightning’s **Electrical Discharge** can arc to exposed enemies behind you. **Electric Touch** needs an enemy within fist reach. Barrier’s **Royal Barrier** intercepts incoming hits while allies can fire outward. A sufficiently powerful opponent can break the shell.
+**Try this with Lightning.** Use **X** to test a firing lane. Hold **B** for a stronger Overcurrent Bolt when the target commits to a direction. If they get around you, **C** can arc to exposed opponents behind you. **V** requires contact.
 
-**Time a Heavy Punch.** Release your guard, face an opponent in melee range and press **J**. The punch can work with your aura off. On default settings it commits 24 guard stamina and starts a six-second cooldown, even on a miss. The attacker is protected during the wind-up and impact, then vulnerable during recovery. A defender can step out of the fist’s path.
+**Try this with Telekinesis.** Crouch and press **X** while aiming at a target. Look around to move them, then left-click to throw. Crouch and cast again to release. Use **V** while looking down for a slam. A normal **X** pushes nearby enemies down instead. **Shift + N** creates a moving pressure field around you.
+
+**Try this without aura.** Release guard, step into reach and press **J**. Heavy Punch has a six-second cooldown on default settings. A miss still costs the attempt, so wait for an opponent to finish dodging.
+
+![Energy Beam fires along the caster’s aim](media/295/energy-beam.jpg)
+
+## Barrier placement
+
+Hold a placement skill to preview it. Release to cast. These controls belong to **Barrier**. Varrier has a separate set of crystal panels and cages.
+
+| Goal | Input |
+| --- | --- |
+| Protect a teammate | Hold **C**, aim at the teammate and release. Start with **Ctrl + C** to cover yourself. |
+| Position a wall | Hold **N**. Start on one of your walls to move it, or start with **Ctrl + N** to make another. |
+| Change placement | Scroll for distance. Use **Ctrl + scroll** to resize a dome, wall or sanctuary. |
+| Angle a wall | While holding **N**, use **Alt + scroll** to tilt and **Alt + Shift + scroll** to rotate. |
+| Dismiss your own field | During a placement preview, look at the field and press **Backspace**. |
+| Intercept or trap | Face an attack and time **V** for Reflective Guard. Use **B** on an opponent for Compression. |
+
+**Absolute Sanctuary** encloses a group. External mental attacks strain it. A strong, intact field can disrupt an existing Dominion link, but entering a weak shell may leave the link intact.
 
 ## Aura Manipulation
 
-Aura Manipulation builds a personal memory from nearby players and NPCs. A stored memory and an active copy occupy separate slots.
+**Start with a visible, active user.** Ask a friend to activate their aura or find an NPC using a compatible power. Activate yours, approach and press **H**.
 
-1. Activate your aura and press **H** near someone whose aura is active. Select a compatible signal to sample it for **3.5 aura**. The sampled level is capped by both your current level and the source’s level.
-2. Choose a sampled technique and bind it to **X**, **C**, **V**, **B** or **N**. Your first active sample fills the five bindings automatically. You can mix eligible skills from active samples.
-3. Use **Aura memory** on the Ability screen to return to a saved sample. You have **four memory slots**. When all four are occupied, the game prompts you to choose which memory to replace.
+1. Select the signal to sample it. The base cost is **3.5 aura**. The sample takes the lower of your level and the source’s level. Your mastery and the source’s training also limit its available moves.
+2. Select the sample and choose **Equip all five** for a complete set. The first active sample fills empty keys automatically.
+3. To mix families, open **Assign moves**, pick the source move, then click or press its destination key. Choose **Done**. A locked skill keeps its own level and mastery requirements even if you bind it to **X**.
+4. Open **Aura memory** to recall a saved family. There are four saved memories. Replacing a memory also removes that active copy. At capacity, recalling another family can displace the one bound to **X**.
 
-| Your current level | Active samples at once |
+| Current level | Active samples |
 | --- | --- |
 | Below 4.0 | 1 |
 | 4.0–5.4 | 2 |
 | 5.5–6.9 | 3 |
 | 7.0 and above | 4 |
 
-Below 3.5, an active sample expires after a short time. Its saved memory is still available. At **5.0**, you can spend **15 aura** to amplify a sample’s strongest stat. Amplification also raises its upkeep. Minefield requires 5.0 to sample. Sampling Telekinesis depends on the server’s settings.
+Below **3.5**, an active sample expires after a short time. You can still recall its memory. At **5.0**, amplification costs **15 aura** before discounts and multiplies the strongest stat of the sample by **1.5** under default rules. Amplified samples cost more to maintain.
+
+**Can’t sample a power?** Minefield requires an actual level of 5.0. Servers must opt in to Telekinesis copying. Aura Manipulation cannot sample Flash Forward, Time Manipulation, Pure Gravity, Energy Dominion or either copying family. Sensing someone through a wall does not guarantee you can sample them.
+
+![A combined Aura Manipulation manifestation with a black and gold edge](images/295/copy.jpg)
 
 ## Channel Master
 
-Channel Master reconstructs an ability from a library. With the default open-library setting, the 28 eligible families are available immediately. A server can instead require you to discover families by sensing active users.
+Channel Master has **34 library entries**. On a default server you can select any family except the two copying powers. If the server requires discovery, activate your aura and observe a visible user with that power active.
 
-1. Activate your aura and press **H** to open the **Channel Master Library**.
-2. Select a family. Set its **Copy level** with the slider or the **− / +** buttons. The upper limit is the lower of your current level and that family’s allowed maximum.
-3. Preview its stats or skills, then apply the channel. The selected family’s techniques occupy your skill keys. Higher reconstruction levels cost more aura to equip, sustain and cast.
+1. Press **H**, choose a family and adjust **Copy level**. Your current level and the family’s ceiling limit the slider.
+2. Check **Skills** and **Cast stats** before choosing **Equip channel**. A level 3.0 reconstruction costs **8.8 aura** and a level 6.0 reconstruction costs **14.8 aura** before discounts. Higher levels also increase upkeep.
+3. At actual level **5.0**, use **Amplify all 5** to boost all five stats on the equipped channel. A reserve only gets the full effect while equipped. Stat limits still apply.
+4. At **95% mastery**, retain another channel if you have a spare active slot. Switching to an already retained channel at its stored level is free. Switching during a cast can cancel it.
 
-For example, equipping a **3.0** channel costs **8.8 aura**. Equipping a **6.0** channel costs **14.8 aura**. A reconstruction at **6.0 or above** unlocks all six of that family’s skills, including its signature. Below 6.0, individual unlocks apply. Cast costs, cooldowns and skill conditions still apply at every level.
+**Why is my signature locked at 6.0?** Most reconstructions unlock their whole set by then. Dominion, Hurricane, Varrier, Energy Dominion and Telekinesis have individual level checks. For example, Absolute Dominion requires 8.0. Check the reconstructed level as well as your own.
 
-At **95% mastery**, you can retain another channel if you have a free active slot. Select an already-retained family to equip it. Compatible retained pairs can use **Master Channel Convergence** in the sixth slot. The library lets you switch that slot back to the selected family’s signature.
+## Combined signatures
 
-## Stagger, wounds and skill gates
+For **Amplified Combination** or **Master Channel Convergence**, keep one of these pairs active together. The game checks the list in this order and uses the first match. Saved memories alone do not count.
 
-You can keep charging through bleeding and glancing hits. A strong direct impact can break the charge. After an impact stagger ends, ordinary combat staggers have a 16-tick recovery window. Dedicated Heavy Punch still uses **J**.
+1. Lightning + Energy Discharge
+2. Lightning + Conjure: Vines
+3. Explosion + Needles
+4. Barrier + Lightning
+5. Barrier + Conjure: Vines
+6. Hydrofreeze + Lightning
+7. Stone Skin + Predator
 
-Wound location, severity, treatment, Recovery and Defense affect blood loss. Treat penetrating and vascular wounds first. Recovery of 8.0 or higher gradually repairs non-amputation injuries. A missing limb still requires the Limb Restoration Catalyst.
+In Channel Master’s library, use the **Sixth** toggle to switch between the selected signature and Convergence. With Aura Manipulation, an eligible single family can supply its own signature when all five keys use that sample. This works with Blademaster, Botanist, Demolition, Arachnid, Lightning Master, Hurricane, Dominion, Demonic Claw and Crescent Slash.
 
-A technique can require both Mastery and actual level. Look at its unlock level on the skill page. Weaker families can complete their kits within their own potential. High-tier signatures generally open at 5.0 or later, and God-tier signatures generally require 6.0 or later.
+**Try it with Zirian.** Sample his active Crescent Slash and equip all five moves. When you meet the unlock requirements, **Shift + N** casts Eclipse Ring. A copy does not grant Zirian’s personal awakening. Reproducing awakened techniques depends on your own breakthrough, training and what you have observed or learned.
 
 ## Automatic High-tier traits
 
-Barrier gains physical durability with its aura lowered. Time Manipulation improves dodge opportunities, and Energy Discharge supports gradual recovery. A native High-tier Lightning user senses powered redstone automatically, typically around 20 blocks away at level 5.0. **H** makes a deliberate reading. Server configuration can adjust the maximum sensory radius and automatic electrical messages. High-tier Aura Manipulation can sense nearby active auras without a manual scan.
+Your native passive unlocks at **actual level 5.0**. You can benefit with **R** off. Dampening, a disabler or event rules can suppress the trait. Copies keep the user’s native passive.
+
+| Native ability | What to try |
+| --- | --- |
+| Lightning | A punch adds electrical damage and can stop a sprint. |
+| Time Manipulation | Punch the same foe again within 1.5 seconds for a stronger follow-up. |
+| Barrier | Land a punch to recover guard. Your body also resists impacts and falls. |
+| Energy Discharge | Punch to create space with a short burst. Minor or treated injuries recover while you move. |
+| Telekinesis | Weaker foes in sight can kneel briefly during combat. The passive pressure itself deals no damage. |
+| Crescent Slash | Land Moon Sickle or Tidal Return at least seven blocks away to slow a foe. |
+| Aura Manipulation and Channel Master | Track active auras through walls. Training helps you recognize familiar powers. |
+
+Several punch effects have a three-second cooldown. Your own passive panel shows what is active and how the effect scales.
+
+## Wounds, knockdowns and finishers
+
+If you are bleeding, **crouch with a usable hand empty** and release guard. This temporarily slows bleeding while you apply pressure. A two-handed cast interrupts it. Check your injuries and treat the wound. A missing limb requires a Limb Restoration Catalyst.
+
+A hard stun or severe bleeding can open a **three-second** finisher window. Move into reach and tap **O** with your weapon holstered, or right-click with a drawn weapon. Cover, movement, PvP rules and encounter protections still matter. The same ongoing wound cannot keep restarting the window.
+
+Aim offensive abilities at the body on the ground. A living opponent takes the hit where their ragdoll lies. A fallen body can still react to a blade, beam, electrical strike or shockwave. Hitting a corpse gives no extra kill or loot. Healing and mental orders still need a valid living target.

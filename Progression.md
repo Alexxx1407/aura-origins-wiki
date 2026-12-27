@@ -1,49 +1,89 @@
 # Progression and rewards
 
-[Wiki home](README.md) · [Getting started](Getting-started.md) · [Combat and copying](Combat-and-copying.md)
+[Wiki home](README.md) · [Getting started](Getting-started.md)
 
-Your first awakening on a server rolls **at least 5.0 natural potential**. You begin at **current level 0.1** with zero mastery. Press **K → Stats → Profile** to follow the character you’re training. Press **U** to see your separate Wellston Battle Pass.
+Your first awakening gives you **at least 5.0 potential**. Your current level starts at **0.1**. Open **K → Profile** to see how far you’ve trained.
 
-| What you see | What it measures |
-| --- | --- |
-| **Potential** | The level your ability can reach at full mastery. A 6.0 potential character reaches current level 3.0 at 50% mastery. |
-| **Mastery** | How much you have developed this ability. Each 100 Mastery XP fills 1% of its mastery bar. Your current level advances in steps of 0.1. |
-| **Battle Pass XP** | Progress along the current reward track. Every **500 XP** unlocks one tier. |
+- **Want your next move?** Check its level and mastery requirements in **K → Abilities**.
+- **Want a particular power?** Collect [matching fragments](#fragments-and-aura-legacy) from its raid.
+- **Want to change your roll?** Read the [token guarantees](#ability-rerolls-and-pity) before spending.
+
+![The profile separates the current level from potential and mastery](images/295/profile.jpg)
 
 ## Build mastery
 
-- **Practice while you play.** Activate your aura and use a technique. On default settings, a minute of qualifying active aura time awards 5 Mastery XP. Another cast refreshes the practice window. Multiple hits share that clock.
-- **Pick up an objective.** Check **K → Journal → Quests** for the listed payouts. Quest claims, eligible combat encounters and raid cases award mastery. The Ability screen shows the unlock conditions for your next skill.
-- **Redeem Mastery Papers.** Use a paper from your hotbar. By default, Common grants 50 Mastery XP, Uncommon 150, Rare 350, Epic 800 and Legendary 1,600. High-value papers or grants near your cap can ask for a second use to confirm.
+**Potential** is your ceiling. **Mastery** determines how much of it you can use. With 6.0 potential and 50% mastery, your current level is 3.0. Levels advance in tenths. Every 100 Mastery XP fills one percentage point.
 
-## Claim achievement rewards
+1. Activate your aura and use a technique. A minute of qualifying practice gives **5 base Mastery XP**. Further casts refresh the practice window. Repeated hits share one clock.
+2. Track a task in **K → Journal → Quests**. Look for Mastery in the payout. Eligible encounters and raids also award mastery. Check **Progression → Achievements** for medals that pay credits and scrolls.
+3. Right-click a **Mastery Scroll**. Confirm again if prompted. Common grants **50 XP**, Uncommon **150**, Rare **350**, Epic **800** and Legendary **1,600** before the cap. A **Battle Pass XP Scroll** fills a separate bar.
 
-Open **K → Journal → Achievements**. Earn **City cartographer** Bronze by discovering two distinct districts, or **Quartermaster** Bronze by opening three raid cases. Claim an earned medal to collect currency and a bundle of Mastery Papers.
+## Awakenings and breakthroughs
 
-| Medal | Mastery Papers |
+Open **Abilities → Awakening**. Readiness starts counting when your current level reaches **5.0**, or your original potential if it was lower. Varrier requires **7.5**. Each stage unlocks automatically when you meet its goals.
+
+| Stage | Total readiness |
 | --- | --- |
-| Bronze | 2 Common |
-| Silver | 3 Uncommon |
-| Gold | 4 Rare |
-| Platinum | 5 Epic, or 5 Legendary for the Nightmare-clear medal |
+| Transcendence | 100 |
+| Ascendance | 225 |
+| Apex | 375 |
 
-Journey achievements also grant a **Common Battle Pass XP Scroll** when first earned. The item name tells you which bar it fills. A Common pass scroll gives **75 pass XP** at the default rate.
+Practice different skills, land hits, defend, complete quests or clear raids. For guided practice, stand at the gold marker, aim at blue and release the requested technique. The optional trial adds readiness. You can also progress through regular play.
 
-## Plan a pass cycle
+When an awakening raises your potential, the mastery percentage can fall. You keep your trained level and have room to grow. A [High-tier family](Abilities.md) such as Lightning or Crescent Slash rolls at **5.0–6.0**. Only breakthroughs can take its ceiling past 6.0.
 
-There are **100 tiers** per cycle, or **50,000 pass XP** from start to finish. Default earnings include 96 XP per active minute and 1 pass XP per 10 Mastery XP earned. City caches, escorts and eligible encounters also contribute. A raid clear awards 65, 100, 160 or 240 pass XP on Story, Standard, Veteran or Nightmare respectively.
+## Ability rerolls and pity
 
-| Free milestone | Guaranteed reward |
+Right-click the token to preview the odds. Right-click again **within five seconds** to spend one. Crouch on the second click to spend up to five from the stack. Choose one result or **Keep current**. Paid rolls count toward pity even if you decline them. **Accepting resets mastery and awakening progress.** Spent tokens stay spent.
+
+| Token | What it rolls | Guaranteed result |
+| --- | --- | --- |
+| Ability Spin Token | Normal pool | After 49 rolls below 6.0, roll 50 gives a God-tier ability at 6.0 or above. |
+| High-Tier Reroll Token | 5.0 or above | After 24 rolls without a God-tier ability, roll 25 gives one. |
+| Legendary Ability Reroll Token | God-tier, 6.0 or above | After nine rolls below 8.0, roll 10 gives 8.0 or above. |
+| Mythical Ability Token | God-tier, 7.6 or above | Every roll meets the floor. No pity counter. |
+
+These counters are separate. A qualifying result resets its own counter. The Spectre Ability Recalibration Device shares the normal counter. A High-tier result of exactly 6.0 clears normal pity but does not count as a God-tier result for High-Tier Token pity.
+
+**Want to keep the ability?** A mutation token changes the trait on your current family. A Legendary Mutation Token offers a compatible Legendary or Secret mutation. You can keep your existing trait.
+
+## Fragments and Aura Legacy
+
+Open **K → Activities → Aura Legacy → Find ability**. Choose a family to see its [raid](Parties-and-raids.md) and rewards.
+
+- **10 matching Aura Fragments** forge one personal totem. Collect any pending fragments first and leave a free inventory slot. The totem guarantees the family. Potential and mutation are rolled.
+- **One Legendary Fragment** lets you roll that family directly. Base chances per clear are **0.10%** on Story, **0.20%** on Standard, **0.35%** on Veteran and **0.60%** on Nightmare, before bonuses.
+- **A Sovereign Totem** rolls a random eligible family with at least **7.5 potential**.
+
+**Review the range before confirming.** These previews show possibilities. Confirming replaces your current ability immediately. You can give ordinary and Legendary Fragments to another player by crouching and using the item, dropping it or putting it in a chest. Forge only after deciding who will use the totem.
+
+## Free wheel and boosters
+
+Open **K → Progression → Boosters**. The free spin returns after **10 online minutes**. Choose **Claim & Roll** when prompted, or **Later** to return on your own. Prizes include scrolls, medical supplies, clothing, lootbags, rerolls and totems. Free an inventory slot if a prize is reserved.
+
+- **Double Mastery and Double Credits** last 30 online minutes by default. Matching tokens extend the timer up to 120 minutes. Mastery Scrolls keep their listed value on default settings.
+- **2× Faction Totem** doubles earned reputation, loyalty and Recognition XP for 30 online minutes. See [Factions](Factions.md).
+- **2× Luck Totem** banks one charge for the next eligible roll, opening or clear. For ability tokens it compares two draws, favoring tier and then potential. A batch uses the charge on its first result only. If you’re saving luck for a raid, leave the free wheel for later.
+
+## Wellston Battle Pass
+
+Press **U**. Each of the **100 tiers** costs **500 Pass XP**. Earn 96 base XP per active minute, plus rewards from mastery, encounters and objectives. Choose any offered fragment options **before** using **Claim all**.
+
+| Free tier | Reward to look for |
 | --- | --- |
-| Tiers **10, 25, 40, 55, 75 and 90** | One Ability Spin Token at each milestone. Using a reroll replaces your ability and potential and starts its mastery over. |
-| Tier **100** | One of eight Legendary Signature garments, including the Wellston Sovereign Coat and Royal Vanguard Jacket. |
+| 10, 25, 40, 55, 75, 90 | Ability Spin Token |
+| 42, 96 | A choice of fragment families |
+| 60 | Boss Beacon |
+| 72 | 2× Faction Totem |
+| 78 | Double Battle Pass XP Totem |
+| 82 | High-Tier Reroll Token |
+| 94 | Breakthrough Notes |
+| 100 | One of eight Legendary Signature garments |
 
-Use **Claim All** in the pass to collect unlocked rewards. The cycle rotates after two hours of active play. Earned, unclaimed rewards go to your pass inbox. At tier 100, you can start the next cycle immediately for free. Optional Premium unlocks a second reward track and carries across cycles.
+A cycle lasts **120 active minutes**. At tier 100 you can reset early for free. When the cycle rotates, check your inbox, titles and Aura Legacy for previous earnings. Premium is a permanent unlock for **12,000 credits** by default.
 
-## Roll guarantees and aura capacity
+## Equipment and vanity
 
-Each token tracks its own streak. Basic guarantees at least 5.0 by roll 50. High guarantees at least 5.0 by roll 25 and keeps a naturally rolled 6.0+ result. Legendary guarantees at least 8.0 by roll 10. Roll values are natural potential. A freshly awakened character starts at actual level 0.1.
+Equip pieces in the head, chest, leg, foot, neckwear, glove and accessory slots. A Signature set needs matching headwear, top, legwear and footwear for its full bonus. Vanity changes your appearance without adding stats. [Arsenal gear](Arsenal.md) goes into a separate weapon locker.
 
-Your current level drives your aura reserve. Higher levels and suitable ability attributes support progressively longer fights. A garment marked +200 Aura Capacity adds 200 usable aura. Your charge percentage carries across equipment changes. Vanity slots are cosmetic.
-
-When the free ten-minute booster is ready, choose **Claim & Roll** or **Later**. Open **K → Journal → Quests → Claim All Rewards** to collect completed quests together. Check your reward inbox for overflow.
+Review automatic deletion before claiming rewards. Rules can include Battle Pass gear. Mark pieces you want to keep as favorites. Faction equipment is protected.

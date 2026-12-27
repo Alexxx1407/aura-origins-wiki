@@ -1,56 +1,112 @@
 # Parties, raids and bosses
 
-There are three ways to take on a major fight in Wellston. Choose a **raid** from the character menu, follow a named boss’s **portal** to its chamber, or accept an invitation to a **legendary field event** and fight in the Overworld.
+**Press K → Activities.** Choose **Browse** for a raid, **World bosses** for a named opponent in a chamber, or **World Events** for an encounter out in the city or countryside. Start raids and chamber fights directly from the menu. The old city entrance markers are gone.
 
-![Interior of the laboratory during the Security Perimeter raid](images/raid.jpg)
+## Get your party ready
 
-## Take a party into a raid
+1. Open **Activities → Party** and invite an online player. The default party limit is four, including the leader. A friend who missed the prompt can choose **View invitation**. Check **Invites on** if nothing arrives.
+2. The leader can promote another member, remove a player or set **PvP ON** for the whole party where the server allows it. Decide before entering a raid. Leave it off for protection against friendly fire.
+3. In **Browse**, choose a trial and difficulty. Check the boss ability, recommended level, party size and rewards. The leader starts the ready check. Each teammate chooses **Accept raid**. Both party invitations and raid checks last one minute.
+4. If someone declines or time runs out, regroup and select **Retry ready check**. Anyone still fighting, on cooldown or carrying a full case inbox can prevent entry. Solo players skip the ready check.
 
-Looking for teammates? [Join the Aura Origins Discord](https://discord.gg/URM2F8Bk7P) and post your trial and difficulty in `#raid-finder`.
+Use `/auraparty chat <message>` for your group and `/auraparty waypoint` to mark your position. The leader can also use `/auraparty pvp on` or `/auraparty pvp off`.
 
-1. Open **K → Raids → Party**. The leader invites an online player. Each invitation names its sender and stays open for one minute.
-2. In **Raids**, the leader selects a trial and difficulty. Check the boss, recommended level and reward preview. For an early run, try **Light Trial** against Evie or **Needle Examination** against Lin on **Story**.
-3. Start the raid. Solo players enter immediately when eligible. For a party, every other member must accept the ready check within one minute. A decline or an expired check leaves the group outside. If someone is under attack or in another encounter, regroup before starting again.
-4. Read the objective when you arrive. Clear the regular enemies and watch for the marked boss landing. After the last required defeat, you have about ten seconds before the boss arrives. Move off the marker and use the surroundings to set up your approach.
-5. After the result, choose **Return now** to go back to your entry position or **Stay here** to look around. Each player chooses independently. If you stay, the room terminal or Raids menu brings the choice back.
+## Start with Light Trial
 
-Use `/auraparty chat <message>` to talk to the group and `/auraparty waypoint` to mark your position for teammates.
+Choose **Light Trial → Story**. Clear the guards, then watch the floor when Evie enters. Stand in the glowing circle for one second. Move to the next marker and repeat until all three lights are active. You can also defeat Evie directly.
 
-## Pick a trial
+For a surrender, wait until the raid boss has **5% health or less**. Empty your main hand, stand within three blocks, look at the boss's face and hold crouch for two seconds. Keep a clear line of sight. A knockout or defeat also settles the fight.
 
-The catalog includes **18 raids** at four difficulties, **Story**, **Standard**, **Veteran** and **Nightmare**. Each raid draws from three to five themed locations. Arlo’s Royal Barrier Trial can put you on a roof terrace or in the training hall. Remi’s Electrical Emergency can take you to a transformer yard. Entrances, cover and enemy positions can change even when you revisit a venue.
+## New Bostin Rematch
 
-Open **K → Journal → Quests** and select **Raid contracts** to see which trials pay an extra daily reward. Select **Raid details** to inspect a trial. Each contract shows how many clears remain. Claim the completed contract before the next Overworld dawn.
+**Zirian · Crescent Slash · Level 5.6**. Bring a partner to the West terrace, Alumni court or Training hall. The guards can use Phase Shift, Energy Discharge, Lightning, Conjure Vines or Crescent Slash. Keep enough space to step sideways.
 
-### Who receives rewards?
+Watch the first crescent for a break in its arc. Step through it and turn to watch the return cut. A safe lane on the way out can become the dangerous one on the way back. After the blade passes, close the distance before Zirian can line up another throw.
 
-Raid clear rewards are personal. Contribute by engaging enemies or supporting the group. Eligible players receive their own payout and case. Check **Raids → Cases** if you need to open or collect yours.
+Look for **Crescent Slash** fragments, the **Returning Arc** badge and **Crescent Dial** watch. Veteran and Nightmare have separate titles, **Cut Both Ways** and **Cut Both Ways · Eclipse**.
 
-For an ordinary street NPC, shared kill credit requires a party member to have recently damaged **that same NPC** and still be alive, nearby and in the same dimension. With the default server settings, the radius is **32 blocks** and the hit must be less than **11 seconds** old. A teammate fighting a separate raid can keep earning their own encounter rewards while you fight in town. The two fights have separate participation records.
+![Zirian outside Wellston High in a staged 2.9.5 portrait](images/295/zirian.jpg)
+
+## All 36 raids
+
+Use the boss name to find your fight, or the fragment name if you're working toward a specific ability. **Eye Station**, **Skywire Array** and **Free Fall** each award research for a different power than the one the boss uses.
+
+### First trials
+
+| Trial | Boss | Fragment | What to watch |
+| --- | --- | --- | --- |
+| Light Trial | Evie | Illumination | Hold each of the three lights. |
+| Needle Examination | Lin | Needles | Sidestep the parallel lanes. |
+| Second Guess | Tess Wen | Flash Forward | Double back after the forecast. |
+| Courtyard Rivalry | Gavin | Stone Skin | Lure Gavin onto cracked tiles. |
+| Split Times | Ira Vale | Speed | Sprint through the marked gate. |
+| Recovery Challenge | Tanner | Regeneration | Block the treatment pad. |
+| Crosswinds | Roe Kim | Whirlwind | Brace or ride the draft. |
+| Field Rounds | Elaine | Healing | Step onto green for first aid. |
+| Warehouse Detonation | Abel | Explosion | Escape the circle or crouch at its center. |
+| Phase Duel | Zeke | Phase Shift | Move to the lit half. |
+| Blind Spot | Mira Quinn | Invisibility | Trigger the lit scanner. |
+
+### High-tier trials
+
+| Trial | Boss | Fragment | What to watch |
+| --- | --- | --- | --- |
+| Agwin Exchange | Rein | Arachnid | Weave between strands. |
+| Energy Examination | Blyke | Energy Discharge | Leave the beam lane or take cover. |
+| Vine Lockdown | Cecile | Conjure: Vines | Jump the roots. |
+| Predator Pursuit | Isen | Predator | Break sight behind stone blinds. |
+| New Bostin Rematch | Zirian | Crescent Slash | Find the gap and check the return path. |
+| Burn Line | Ash Kade | Flame Claw | Jump the tracks or cool off on blue. |
+| Electrical Emergency | Remi | Lightning | Leave the cross or touch its ends. |
+| Breach Detail | Verte | Demolition | Get out of the charge row. |
+| Eye Station | Nico Hart | Hurricane | Follow the calm eye while dodging Whirlwind. |
+
+### Advanced trials
+
+| Trial | Boss | Fragment | What to watch |
+| --- | --- | --- | --- |
+| Root Quarantine | Byron | Botanist | Fight in the clear center. |
+| Cold Front | Liam | Hydrofreeze | Leave the pool for dry grates. |
+| Rooftop Spar | Kuyo | Blademaster | Get behind the sweeping arc. |
+| Skywire Array | Dex Lunn | Lightning Master | Ground the array on copper plates. Dex uses Lightning. |
+| Royal Barrier Trial | Arlo | Barrier | Crouch at the three gold links to open the defense. |
+| Red Assembly | Kassandra | Particles | Slip through the red wall and dodge the hand. |
+| Security Perimeter | Keene | Minefield | Avoid marked mines or crouch at the center to disarm. |
+| The Crystalline Director | Valerie | Varrier | Break teammates out of crystal prisons. |
+| Joker Gauntlet | John | Aura Manipulation | Separate John from his aura sources. |
+| Free Fall | Reva Sloane | Pure Gravity | Dodge Telekinesis and keep clear of both wells. |
+| Disciplinary Hearing | Vaughn | Telekinesis | Crouch on iron anchors against the pressure. |
+| Frozen Moment | Seraphina | Time Manipulation | Keep moving as pulses hit your previous position. |
+| The Redline Foundry | Mira Calder | Demonic Claw | Hold cyan pads, then use a heat shield or leave the blast ring. |
+| Redline Reactor | Vela Oris | Energy Dominion | Move through the gap between rings. |
+| Throne of Dominion | Orrin | Dominion | Crouch beside captives and controlled allies to cut their links. |
+| Counterpoint | Cameron | Channel Master | Attack during channel changes. |
+
+## Who gets the rewards?
+
+Contribute damage, effective aid, shielding or objective actions. Each eligible participant earns a personal payout and credit toward their own [faction](Factions.md). The summary keeps sealed case contents hidden. Check **Activities → Cases** to open and claim cases that went to your inbox. **Drop rates** shows possible rewards. Use **Aura Legacy** to inspect your fragment progress.
+
+| Difficulty | Base weapon roll | With Double Luck |
+| --- | ---: | ---: |
+| Story | 4% | 8% |
+| Standard | 6% | 12% |
+| Veteran | 8% | 16% |
+| Nightmare | 10% | 20% |
+
+A successful roll can add **one** eligible unowned [weapon](Arsenal.md) directly to the locker. You can miss out if you already own everything in the rolled rarity range. World bosses use a 5% base roll, rising to 10% with Double Luck.
+
+Choose **Return now** or **Stay here** individually. To leave later, use the room terminal or reopen the raid menu. The 20-second raid cooldown applies across trials.
 
 ## Named boss chambers
 
-Open **M → People** to find an available named boss and track the marker. At the marked spot in Wellston, **right-click the luminous pedestal**. Enter solo or have the party leader invite online teammates in Wellston. Each encounter has a room built for its boss, such as Remi’s Storm Substation or Arlo’s Bastion. After the fight, **Stay here** and **Return now** work the same way as in a raid.
+Open **Activities → World bosses → Ready**. Inspect **Combat**, **Equipment**, **Totems & loot** and **Rivalry** before selecting **Challenge**. These fights are lethal.
+
+Choose **Enter solo** or have the party leader choose **Enter with party**. Each available teammate has a short invitation window of about 15 seconds. Choose **Join** to teleport. Put away any item held on your inventory cursor first. If you see **Set up party**, check that you're leading a party with a teammate ready to travel.
 
 ## Legendary field events
 
-Open **K → Journal → World Events**. Select an incident for its threat, location, recommended level, suggested party and objective. **Track** adds a destination to the HUD and map. An **orange mountain** marks a legendary threat.
+Choose **Travel to field** on an available legendary encounter or accept the server invitation. Allow for the arrival countdown, normally 30 seconds. Fight near the site and contribute damage or support. If you fall, you can return at staging with brief protection. After settlement, participants return to city spawn.
 
-Open the server-wide invitation to see the boss, ability, level and location. Accept to join staging. The first arrival starts a 30-second countdown. If you fall during the encounter, you respawn at staging with brief protection. On completion, participants return to city spawn. Damage, effective healing, shielding and objective actions can qualify for personal rewards.
+For smaller incidents, use **Activities → World Events** and track the objective. Open the [city map](Wellston.md) to plan your approach.
 
-The terrain gives each encounter a different approach. Bracken Meadow has boulders beside a footpath, Northwatch Proving Ground has broken walls along its training lanes, and Cairn Hollow has a gravel wash beneath a wooded slope. For local Spectre or EMBER operations, you first need to discover the covert site before its Journal entry appears.
-
-## Raid supply rolls
-
-Before entering, inspect guaranteed rewards and odds for each difficulty. During a raid, open chat and click **Possible Rewards** beside the objective. All 18 raids award Combat XP and personal supply rolls.
-
-| Difficulty | Combat XP | Extra rolls per eligible player |
-| --- | ---: | ---: |
-| Story | 35 | 1 |
-| Standard | 75 | 2 |
-| Veteran | 140 | 2 |
-| Nightmare | 240 | 3 |
-
-Nightmare raid completions are the exclusive source of Legendary Ability Roll Tokens.
-
-[Wiki home](README.md) · [Wellston map and school life](Wellston.md) · [Combat and copying](Combat-and-copying.md)
+[Wiki home](README.md) · [Game Master](Game-Master.md) · [Progression](Progression.md)

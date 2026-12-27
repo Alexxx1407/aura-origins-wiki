@@ -160,3 +160,23 @@
     }
   });
 })();
+
+/* Leave the still in place until the reader asks for motion. */
+for(const link of document.querySelectorAll('.footage a')){
+  const poster=link.querySelector('img'), src=poster.getAttribute('src'), label=link.querySelector('span')
+  const toggle=play=>{
+    poster.src=play?link.href:src
+    label.textContent=play?'■ Stop clip':'▶ Play clip'
+    link.setAttribute('aria-label',(play?'Stop ':'Play ')+poster.alt)
+  }
+  link.addEventListener('click',e=>{
+    if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return
+    e.preventDefault()
+    const play=poster.getAttribute('src')===src
+    document.dispatchEvent(new Event('aura-stop'))
+    toggle(play)
+  })
+  document.addEventListener('aura-stop',()=>{if(poster.getAttribute('src')!==src)toggle(false)})
+  poster.addEventListener('error',()=>{if(poster.getAttribute('src')!==src)toggle(false)})
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)document.dispatchEvent(new Event('aura-stop'))})

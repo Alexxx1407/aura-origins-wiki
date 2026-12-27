@@ -1,8 +1,17 @@
 const fs = require('node:fs')
 const path = require('node:path')
+const { createHash } = require('node:crypto')
 const { pathToFileURL } = require('node:url')
 
 const root = path.resolve(__dirname, '..')
+// Use the asset contents so returning visitors pick up new layouts and scripts.
+function versionedAsset(name) {
+  const digest = createHash('sha256').update(fs.readFileSync(path.join(root, 'assets', name))).digest('hex')
+  return 'assets/' + name + '?v=' + digest.slice(0, 12)
+}
+const stylesheet = versionedAsset('wiki.css')
+const controls = versionedAsset('wiki.js')
+let searchIndex
 const site = 'https://alexxx1407.github.io/aura-origins-wiki/'
 const repository = 'https://github.com/Alexxx1407/aura-origins-wiki'
 const topics = [
@@ -81,7 +90,7 @@ function nav(current) {
   return `<nav id="main-nav" aria-label="Wiki guides"><p>Player guide</p>${item('README','Wiki home')}${topics.filter(t=>!t[0].startsWith('Release-')).map(([id,title])=>item(id,title)).join('')}</nav>`
 }
 function frame(id,title,summary,inside) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} · Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#151a2e"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} · Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="assets/wiki.css"><script src="assets/search-index.js" defer></script><script src="assets/wiki.js" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 2.9.5</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('https://discord.gg/URM2F8Bk7P','Discord')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} · Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#151a2e"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} · Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="${stylesheet}"><script src="${searchIndex}" defer></script><script src="${controls}" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 2.9.5</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('https://discord.gg/URM2F8Bk7P','Discord')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
 }
 function home() {
   const section = id => topics.find(r=>r[0]===id)
@@ -113,6 +122,7 @@ function clip(id,alt) {
   return '<figure class="shot footage"><a href="'+src+'.gif" aria-label="Play '+escape(alt)+'"><img loading="lazy" src="'+src+'.jpg" alt="'+escape(alt)+'"><span>▶ Play clip</span></a><figcaption>'+escape(alt)+'</figcaption></figure>'
 }
 async function build() {
+  const articles = []
   const {marked} = await import(pathToFileURL(require.resolve('marked')).href)
   const index = [{title:'Wiki home',section:'',text:'Aura Origins 2.9.5 player wiki',url:'index.html'}]
   for (const [id,title,description] of topics) {
@@ -169,9 +179,11 @@ async function build() {
     if(id==='Audio-and-settings') html=html.replace('<p><a href="media/', '<audio controls preload="none" aria-label="Six ability pairs recorded in multiplayer" src="media/ability-comparisons.ogg"></audio><p><a href="media/')
     const onPage=sections.filter(s=>s.depth===2).map(s=>a('#'+s.key,s.name)).join('')
     const article=`<div class="layout">${nav(id)}<main class="article" id="content"><div class="crumb">${a('index.html','Wiki home')} <span>/</span> Player handbook</div><h1>${escape(title)}</h1><div class="prose">${html}</div></main><aside class="toc" aria-label="On this page"><p>On this page</p>${onPage}</aside></div>`
-    fs.writeFileSync(path.join(root,page(id)),frame(id,title,description,article))
+    articles.push([id,title,description,article])
   }
   fs.writeFileSync(path.join(root,'assets/search-index.js'),'window.wikiSearch = '+JSON.stringify(index).replace(/</g,'\\u003c')+';\n')
+  searchIndex = versionedAsset('search-index.js')
+  for (const args of articles) fs.writeFileSync(path.join(root, page(args[0])), frame(...args))
   fs.writeFileSync(path.join(root,'index.html'),home())
   fs.writeFileSync(path.join(root,'.nojekyll'),'')
   console.log(`Built ${topics.length+1} pages and ${index.length} search entries.`)

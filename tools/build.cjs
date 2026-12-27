@@ -72,16 +72,16 @@ const plain = value => value.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').rep
 const slug = value => value.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 -]/g, '').trim().replace(/\s+/g, '-')
 const page = id => id === 'README' ? 'index.html' : id + '.html'
 const a = (target,label) => '<a href="' + target + '">' + escape(label) + '</a>'
-const arrow = '<span class="arrow" aria-hidden="true">â†’</span>'
+const arrow = '<span class="arrow" aria-hidden="true">→</span>'
 const logo = '<span class="brand-mark" aria-hidden="true">A</span><span>AURA <b>ORIGINS</b></span>'
-const top = `<header class="mast"><div class="mast-inner"><a class="brand" href="index.html" aria-label="Aura Origins wiki home">${logo}</a><span class="brand-kind">Player wiki</span><div class="search"><label class="sr" for="wiki-search">Search the wiki</label><span class="lens" aria-hidden="true"></span><input id="wiki-search" type="search" placeholder="Search the wiki" autocomplete="off"><kbd aria-hidden="true">/</kbd><div id="search-results" hidden></div></div><button id="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Guides <span aria-hidden="true">â˜°</span></button></div></header>`
+const top = `<header class="mast"><div class="mast-inner"><a class="brand" href="index.html" aria-label="Aura Origins wiki home">${logo}</a><span class="brand-kind">Player wiki</span><div class="search"><label class="sr" for="wiki-search">Search the wiki</label><span class="lens" aria-hidden="true"></span><input id="wiki-search" type="search" placeholder="Search the wiki" autocomplete="off"><kbd aria-hidden="true">/</kbd><div id="search-results" hidden></div></div><button id="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Guides <span aria-hidden="true">☰</span></button></div></header>`
 const figures = {}
 function nav(current) {
   const item = (id,name) => `<a href="${page(id)}"${current===id?' aria-current="page"':''}>${escape(name)}</a>`
   return `<nav id="main-nav" aria-label="Wiki guides"><p>Player guide</p>${item('README','Wiki home')}${topics.filter(t=>!t[0].startsWith('Release-')).map(([id,title])=>item(id,title)).join('')}</nav>`
 }
 function frame(id,title,summary,inside) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} Â· Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#122e2c"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} Â· Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="assets/wiki.css"><script src="assets/search-index.js" defer></script><script src="assets/wiki.js" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 2.9.5</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('https://discord.gg/URM2F8Bk7P','Discord')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} · Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#151a2e"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} · Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="assets/wiki.css"><script src="assets/search-index.js" defer></script><script src="assets/wiki.js" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 2.9.5</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('https://discord.gg/URM2F8Bk7P','Discord')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
 }
 function home() {
   const section = id => topics.find(r=>r[0]===id)
@@ -117,7 +117,7 @@ async function build() {
   const index = [{title:'Wiki home',section:'',text:'Aura Origins 2.9.5 player wiki',url:'index.html'}]
   for (const [id,title,description] of topics) {
     const md = fs.readFileSync(path.join(root,id+'.md'),'utf8')
-    let html = marked.parse(md).replace(/<h1[^>]*>[\s\S]*?<\/h1>/,'').replace(/<p><a href="README\.md">Wiki home<\/a> Â· <a[^>]+>[^<]+<\/a><\/p>/,'')
+    let html = marked.parse(md).replace(/<h1[^>]*>[\s\S]*?<\/h1>/,'').replace(/<p><a href="README\.md">Wiki home<\/a> · <a[^>]+>[^<]+<\/a><\/p>/,'')
     html = html.replace(/href="([\w.-]+)\.md(#[^"]*)?"/g,(_,name,anchor)=>'href="'+page(name)+(anchor||'')+'"')
     if(id==='Release-1.1')html='<p><strong>Historical guide.</strong> These are the original 1.1 notes. For current installation instructions see <a href="Getting-started.html">Getting started</a>.</p>'+html
     const sections = []

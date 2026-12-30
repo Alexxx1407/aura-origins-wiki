@@ -66,10 +66,26 @@ Open **K → Intelligence → Investigations** and choose an available lead. In 
 
 ## Wanted players and public reputation
 
+An unseen killing does not open a wanted case. An independent witness must see both people. A victim who identified the attacker can still report after five quiet seconds if alive and conscious. Earlier reports and warrants remain in force.
+
+Aiming a firearm at a civilian for five ticks can make them raise their hands and plead. A trusted senior officer may see a different response as they step aside. A wall or another person can interrupt the sight line.
+
 Open **Authorities → Wanted & Operations** to review incident reports. A report can give a last known location. A player can move away before you arrive. Check for fresh sightings before committing to a search.
+
+### Detention and rescue
+
+A District Patrol sentence lasts **50 real seconds**. Reconnecting does not restart it. While cuffed you cannot move, attack or use incompatible powers. Where terrain damage is enabled, a teammate can break the reinforced cell front with sufficient force, enter, right-click the prisoner empty-handed and stay close while the cuffs open. Guards can call reinforcements. Both players face wanted and reputation consequences.
+
+### Clear a record
 
 For a fresh start, visit Authorities reception in civilian clothing after resolving any warrant, pursuit or detention. Choose **Forgive me → Review payment**. The fee starts at **$10,000** and rises with your record.
 
 **Read the quote before paying.** This permanently resets public reputation, including positive public reputation, to zero. It also clears notoriety and negative faction standings, lifts betrayal sanctions and brings suspended loyalty back to 15. You keep your rank, positive faction standing and friendships.
+
+## Earn an operative signature
+
+On a Spectre or EMBER mission, deploy an operative and complete a required objective within **24 blocks** and in their sight. Collect the assignment pay. Each operative who saw a qualifying objective gives one personal chance at their own Signature Totem, even if they saw several goals. Automatic pay counts. Canceled assignments do not.
+
+The default base chance is **0.75% per witness**. One luck charge covers the squad. Each miss adds 20 points to that operative's counter, enough for a guarantee on the 50th qualifying assignment with that witness at the default 1,000-point threshold. Check **Ability Variants** for current server settings.
 
 [Wiki home](README.md) · [Wellston](Wellston.md) · [Parties and raids](Parties-and-raids.md)

@@ -49,6 +49,12 @@ Choose an area outside raid rooms, boss chambers, the Ability Lab and other matc
 
 ![Editing the arena corners, team starts and goal on the map](images/295/arena.jpg)
 
+## Set terrain and equipment rules
+
+New events allow wall damage and repairs by default. Check terrain options on older presets. Building doors remain usable during a match. If someone knocks out a support, watch for [falling masonry](Destruction.md#dodge-falling-debris). Final Impact is disabled in nonlethal events, and PvP rules still apply.
+
+Event teams take over during the match. Joining closes the menu and your usual party returns afterward. Game Masters can use `/gm firearms` and `/gm ammunition` during events. Match ammunition stays separate from permanent reserves. Check [firearm dependencies and controls](Getting-started.md) before hosting.
+
 ## While the match is running
 
 From **Live**, pause or resume, follow a participant, enter the spectator camera or send an announcement. Use **End event** to close the match. Participants can use `/gm leave`. **Results** shows history and rankings, also available through `/gm stats`.

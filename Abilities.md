@@ -1,12 +1,27 @@
 # Ability directory
 
-[Wiki home](README.md) · [Combat and copying](Combat-and-copying.md)
+[Wiki home](README.md) · [Combat and copying](Combat-and-copying.md) · [Update history](Versions.md)
 
 Find all **36 ability families** by name, or look up a move to see which key casts it. The numbers show the **potential you can roll** on default settings. Your current level and mastery determine which moves you can use. See [Progression](Progression.md) for training and breakthroughs.
 
 ![Moon Sickle leaves the caster’s hand in a narrow arc, shown at 80% speed](media/295/moon-sickle.jpg)
 
 Read each row from left to right in default key order. If your skills look different, check your bindings and [Original Techniques](#original-techniques).
+
+## Ability Variants
+
+Open **K → Abilities → Ability Variants**. Filter by family, rarity, owner, source or discovery status. You can rotate and zoom the preview, switch to the awakened aura and compare all five stats before earning a design. The collection covers **560 appearances** across the same 36 families.
+
+| What you’re looking for | How to get it |
+| --- | --- |
+| 36 Originals and 360 standard variants | Your first awakening and each ability roll include a separate appearance draw. A **Variant Totem** rolls again on your natural family. Each family has two entries per rarity, even at Low tier. |
+| 164 exclusive signatures | Find the named character in the collection and check the listed encounter. Their **Signature Totem** grants that exact design if your natural ability matches. A copy cannot qualify. |
+
+For example, Remi’s **Pink Thunder** keeps Lightning’s close sparks and the same six techniques. Arlo’s **Royal Bastion** requires Barrier. Valerie’s **Imperial Aegis** requires Varrier. The **Signature** rarity on an ordinary roll and the **sixth skill** on Shift + N are independent of these exclusive rewards.
+
+Each variant boosts Power, Speed, Trick, Recovery and Defense. One favored stat gets the larger amount. The bonuses start at 10% of their full value and grow with mastery. Your level, potential, passive and skill requirements stay the same. A discovered design stays in your collection after a reroll. To equip it again, you need another matching result or totem.
+
+[Compare roll odds, full bonuses and guarantees →](Progression.md#variant-odds-and-guarantees)
 
 ## Playing Crescent Slash
 
@@ -26,27 +41,27 @@ In Aura Origins, Zirian has kept training since New Bostin. He can now hold seve
 | Ability | Potential and skills · X, C, V, B, N, Shift + N |
 | --- | --- |
 | **Crescent Slash** | **5.0–6.0** · Throw a blade past the front line and move to change the return angle.<br>Moon Sickle · Waxing Step · Half Moon · Backspin · Tidal Return · Eclipse Ring |
-| **Needles** | **0.1–2.0** · Line up narrow shots and use a volley to cover a wider opening.<br>Threadshot · Herringbone Volley · Palm Quills · Needle Fan · Seam Piercer · Sevenfold Salvo |
+| **Needles** | **0.1–2.0** · Fire a single needle, a pair or a fan of four. Training tightens the spread.<br>Needle Shot · Double Shot · Needle Volley · Rapid Barrage · Focused Release · Precision Barrage |
 | **Energy Discharge** | **5.0–6.0** · Fire a beam down a lane, scatter nearby foes or propel yourself away.<br>Energy Beam · Precision Shot · Energy Sphere · Energy Propulsion · Energy Pulse · Overcharged Piercing Beam |
 | **Lightning** | **5.0–6.0** · Bolt at range, shock at arm’s length or redirect an electrical attack.<br>Lightning Bolt · Electrical Discharge · Electric Touch · Overcurrent Bolt · Lightning Redirection · Skyfall Discharge |
 | **Energy Dominion** | **6.5–10.0** · Steer divided beams and reverse incoming energy. Look for crimson energy.<br>Dominion Lance · Refracted Barrage · Crimson Overdrive · Energy Reversal · Convergence Sphere · Final Dominion: Obliteration |
-| **Explosion** | **3.5–5.0** · Dislodge a group with an airburst or concentrate a blast on cover.<br>Burst Pellet · Airburst · Breach Palm · Split Charge · Compression Bomb · Detonation Bloom |
-| **Hydrofreeze** | **6.0–10.0** · Freeze a lane with ice. Switch to Original Techniques for Water Form.<br>Ice Splinter · Rime Burst · Ice Edge · Glacier Lance · Pressure Glacier · Glacial Crown |
-| **Particles** | **6.0–10.0** · Build a hand to strike or grab, or send a line of stakes up through the ground.<br>Particle Arrows · Particle Stake Eruption · Particle Fist · Particle Grasp · Giant Particle Hand · Particle Dominion |
-| **Illumination** | **0.1–2.0** · Flash a group to outline targets. Face away from an incoming flash to avoid blindness.<br>Light Pin · Focal Flash · Flare Palm · Collimated Ray · Flare Seed · Prism Flare |
+| **Explosion** | **3.5–5.0** · Push enemies away with V or chain three blasts with N.<br>Weak Burst · Directed Explosion · Repulsive Burst · Concentrated Blast · Explosive Chain · Concentrated Detonation |
+| **Hydrofreeze** | **6.0–10.0** · Crouch with X to pull. Tap V to dive or resurface where you can stand.<br>Water Lash · Ice Razor · Water Form · Ice Lance · Ice Prison · Drowning Cloak |
+| **Particles** | **6.0–10.0** · Watch the separate particle meter. Hold B to grasp several foes.<br>Needle Volley · Stake Garden · Knuckle Drive · Binding Hands · Titan Palm · Red Orchestra |
+| **Illumination** | **0.1–2.0** · Mark a point with V or catch opponents facing you with B.<br>Palm Light · Path Light · Signal Flare · Dazzle · Guiding Light · Radiant Field |
 
 ## Close combat and movement
 
 | Ability | Potential and skills · X, C, V, B, N, Shift + N |
 | --- | --- |
-| **Stone Skin** | **2.0–3.5** · Trade blows at close range. The original set lets you brace and harden your skin.<br>Flint Throw · Boulder Roll · Granite Hook · Fracture Shot · Basalt Hammer · Bedrock Uplift |
+| **Stone Skin** | **2.0–3.5** · Plant your feet with Heavy Stance to resist displacement.<br>Stone Activation · Reinforced Strike · Heavy Stance · Hardened Body · Reinforced Assault · Reinforced Breaker |
 | **Flame Claw** | **5.0–6.0** · Rake in close, then catch a retreating opponent with a fan of fire.<br>Cinder Talon · Ember Fall · Cross Rake · Flame Fan · Furnace Talon · Three-Claw Reap |
 | **Demonic Claw** | **6.0–10.0** · Close the gap, catch a retreat and keep the pressure on a raised guard.<br>Infernal Rend · Predator’s Rush · Crimson Cross · Abyssal Grasp · Ravaging Barrage · Demonic Descent |
-| **Speed** | **2.0–3.5** · Step into a hit with Momentum Hook. The original set adds directional dashes.<br>Snap Throw · Rapid Scatter · Momentum Hook · Slipstream Fan · Velocity Driver · Overtaking Strike |
+| **Speed** | **2.0–3.5** · Build up a sprint before committing to Momentum Strike.<br>Quick Step · Running Start · Lateral Dash · Momentum Strike · Breakaway · Velocity Rush |
 | **Blademaster** | **6.0–10.0** · Press X to draw the katana and X again to put it away. Attack to slash.<br>Energy Katana · Blade Rain · Katana Sweep · Knife Fan · Piercing Saber · Crossed Greatsword |
-| **Phase Shift** | **3.5–5.0** · Fight with pressure strikes or switch to the original set to choose a form.<br>Phase Bolt · Pressure Break · Phase Hook · Phase Lance · Braced Hammer · Phase Cross |
+| **Phase Shift** | **3.5–5.0** · Trade power and speed for recovery and protection. Phase Counter returns you to offense.<br>Offensive Form · Defensive Form · Phase Jab · Braced Step · Phase Counter · Adaptive Form Break |
 | **Demolition** | **5.0–6.0** · Break a guard or fracture the ground under a group.<br>Breach Slug · Spall Burst · Impact Fist · Fracture Round · Siege Charge · Fault Rupture |
-| **Arachnid** | **5.0–6.0** · Use back limbs to reach beyond a punch. The original set adds a leap and a guard.<br>Flicked Shard · Skitter Scatter · Jointed Thrust · Paired Shards · Piercing Spur · Scissor Rake |
+| **Arachnid** | **5.0–6.0** · Leap past cover before thrusting with the limbs on your back.<br>Piercing Limb · Arachnid Guard · Arachnid Leap · Skittering Pursuit · Multi-Limb Restraint · Eight-Limb Barrage |
 
 ## Defenses and area control
 
@@ -56,9 +71,9 @@ In Aura Origins, Zirian has kept training since New Bostin. He can now hold seve
 | **Varrier** | **7.5–10.0** · Build linked crystal panels. Individual sections fracture under sustained hits.<br>Crystalline Aegis · Diamond Barrage · Crystal Prison · Interlocking Fortress · Crystalline Assault · Absolute Containment |
 | **Telekinesis** | **7.0–10.0** · Crouch and press X to lift a target. Aim to steer and attack to throw.<br>Pressure Collapse · Crushing Force · Kinetic Slam · Force Deflection · Mass Restraint · Absolute Command |
 | **Minefield** | **6.0–10.0** · Track movement in your domain and time a chain of ground charges.<br>Subterranean Detonation · Domain Capture · Mine-Enhanced Strike · Chain Detonation · Devastating Ground Mine · Minefield Domination |
-| **Whirlwind** | **2.0–3.5** · Send a blade of air across a lane or lift several foes in a vortex.<br>Airfoil · Shear Cell · Gust Cleave · Crosswind Fan · Pressure Lance · Vortex Column |
+| **Whirlwind** | **2.0–3.5** · Deflect incoming shots with V or lift a group in a vortex.<br>Air Push · Updraft · Crosswind · Slipstream · Wind Funnel · Vortex Release |
 | **Conjure: Vines** | **5.0–6.0** · Pull enemies into a thicket. The original set lets you lash, bind and screen.<br>Briar Thorn · Bramble Break · Vine Whip · Twin Tendrils · Briar Pike · Binding Thicket |
-| **Botanist** | **6.0–10.0** · Erupt roots under a group. Switch to the original set for a breakable timber wall.<br>Bark Spike · Root Eruption · Trunk Uppercut · Timber Ram · Heartwood Hammer · Old-Growth Stand |
+| **Botanist** | **6.0–10.0** · Guard with C or spread roots with N to snare intruders and intercept Minefield blasts.<br>Vine Snare · Trunk Guard · Thorn Bloom · Trunk Launch · Root Network · Sovereign Grove |
 | **Time Manipulation** | **8.0–10.0** · Freeze shots, step through a gap or rewind recent harm. Frozen hits resolve when time resumes.<br>Temporal Strike · Temporal Deceleration · Temporal Step · Time Stop · Temporal Rewind · Absolute Time Dominion |
 | **Dominion** | **8.0–10.0** · Interrupt concentration or issue orders to a target that can fight back. PvP rules apply.<br>Sovereign's Order · Mental Suppression · Puppeteer · Collective Command · Absolute Obedience · Absolute Dominion |
 
@@ -68,9 +83,9 @@ In Aura Origins, Zirian has kept training since New Bostin. He can now hold seve
 
 | Ability | Potential and skills · X, C, V, B, N, Shift + N |
 | --- | --- |
-| **Predator** | **5.0–6.0** · Track moving targets. Use the original set to lock onto a heartbeat.<br>Hunting Dart · Scatter Cast · Raking Hook · Paired Barbs · Tracking Spike · Pouncing Strike |
-| **Flash Forward** | **2.0–3.5** · Anticipate movement and lead shots. The original set adds a counter window.<br>Sightline Dart · Predicted Scatter · Intercepting Palm · Paired Bearings · Lead Shot · Crossing Counter |
-| **Invisibility** | **3.5–5.0** · Strike from concealment. The original set lets you extend the veil to others.<br>Sleeve Dart · Caltrop Scatter · Blindside Cut · Throwing Fan · Quiet Stiletto · Hidden Volley |
+| **Predator** | **5.0–6.0** · Lock onto a heartbeat and step toward a visible target with B.<br>Enhanced Senses · Target Lock · Predatory Strength · Pursuit · Advanced Predator · Predatory Impact |
+| **Flash Forward** | **2.0–3.5** · Read movement and time B against an incoming frontal melee hit.<br>Glimpse · Motion Read · Slip Step · Counter Window · Anticipation · Perfect Read |
+| **Invisibility** | **3.5–5.0** · Silence your footsteps or share concealment by touch. Hits reveal you.<br>Fade · Silent Step · Veil Touch · Vanish · Extended Veil · Group Concealment |
 | **Healing** | **3.5–5.0** · Treat a teammate at close range. Use C for Self Mend.<br>Healing Touch · Self Mend · Stabilize · Tissue Repair · Sustained Care · Critical Recovery |
 | **Regeneration** | **2.0–3.5** · Treat yourself over time. B sets a broken bone.<br>Close Wound · Steady Pulse · Knit Tissue · Set Bone · Rapid Mending · Trauma Recovery |
 
@@ -88,37 +103,26 @@ In Aura Origins, Zirian has kept training since New Bostin. He can now hold seve
 
 ## Reading skill effects
 
-**Focal Flash** sends a fan of rays toward your aim point. Looking away can save your sight, but an opponent may still see your outline. Break line of sight to avoid both effects.
+**Illumination** splits scouting and disruption between two keys. Use **V** to mark nearby threats with Signal Flare. **B** casts Dazzle. Break line of sight or turn away from the caster to protect your vision.
 
-**Momentum Hook** starts with a push off the ground. The punch lands two ticks later from your new position. Leave room for that first step.
+**Speed** rewards a clear approach. Give yourself room to accelerate with **C**, then use **B** to turn that running momentum into a hit. Watch the wall behind your target. A hard launch into weak cover can send [debris](Destruction.md) back into the fight.
 
-![Focal Flash outlining a target seen by a second player](images/focal-flash.webp)
-
-![A grounded Momentum Hook stepping into contact](images/momentum-hook.webp)
+Older clips show [Focal Flash](images/focal-flash.webp) and [Momentum Hook](images/momentum-hook.webp). The directory above uses the current skill names and keys.
 
 ## Original Techniques
 
-In **Options → Controls → Key Binds**, assign a key to **Switch offensive / original techniques**. Switch between casts. These **17 families** have a second set. For example, switch Speed to get movement skills or Hydrofreeze to get Water Form. Healing and Regeneration always use their restorative sets.
+In **Options → Controls → Key Binds**, assign a key to **Switch original and alternate techniques**. Switch between casts. What changes depends on your family.
+
+- **Tempo** keeps the six moves above, cuts base cooldowns by **12%** and costs **15%** more aura. Original is the starting setting for Needles, Illumination, Stone Skin, Speed, Whirlwind, Flash Forward, Explosion, Phase Shift, Invisibility, Predator and Arachnid.
+- **Blademaster, Conjure: Vines, Demolition and Flame Claw** have the original moves below. For example, switching Blademaster changes **C** from Blade Rain to Energy Knives.
+- **Hydrofreeze and Botanist** keep their specialized moves in both sets. **Healing and Regeneration** always use their restorative sets.
 
 | Ability | Original skills · X, C, V, B, N, Shift + N |
 | --- | --- |
-| **Arachnid** | Piercing Limb · Arachnid Guard · Arachnid Leap · Skittering Pursuit · Multi Limb Restraint · Eight Limb Barrage |
 | **Blademaster** | Energy Katana · Energy Knives · Crescent Energy Slash · Dual Blade Assault · Body Blade Eruption · Fused Greatsword |
-| **Botanist** | Root Grasp · Timber Barrier · Binding Canopy · Trunk Ram · Root Network · Dominion Of Trunks |
 | **Conjure: Vines** | Vine Lash · Vine Bind · Vine Pull · Thorn Shard · Vine Screen · Vine Lattice |
 | **Demolition** | Demolition Fist · Shatter Burst · Floor Breach · Breaching Rush · Structural Breaker · Total Demolition |
-| **Explosion** | Weak Burst · Directed Explosion · Repulsive Burst · Concentrated Blast · Explosive Chain · Concentrated Detonation |
 | **Flame Claw** | Claw Manifestation · Burning Slash · Rapid Claw Assault · Circle of Fire · Advanced Flame Claw Control · Piercing Flame Assault |
-| **Flash Forward** | Glimpse · Motion Read · Slip Step · Counter Window · Anticipation · Perfect Read |
-| **Hydrofreeze** | Water Jet · Ice Snare · Water Form · Ice Lance · Glacial Hold · Glacial Surge |
-| **Illumination** | Palm Light · Path Light · Signal Flare · Dazzle · Guiding Light · Radiant Field |
-| **Invisibility** | Fade · Silent Step · Veil Touch · Vanish · Extended Veil · Group Concealment |
-| **Needles** | Needle Shot · Double Shot · Needle Volley · Rapid Barrage · Focused Release · Precision Barrage |
-| **Phase Shift** | Offensive Form · Defensive Form · Phase Jab · Braced Step · Phase Counter · Adaptive Form Break |
-| **Predator** | Enhanced Senses · Target Lock · Predatory Strength · Pursuit · Advanced Predator · Predatory Impact |
-| **Speed** | Quick Step · Running Start · Lateral Dash · Momentum Strike · Breakaway · Velocity Rush |
-| **Stone Skin** | Stone Activation · Reinforced Strike · Heavy Stance · Hardened Body · Reinforced Assault · Reinforced Breaker |
-| **Whirlwind** | Air Push · Updraft · Crosswind · Slipstream · Wind Funnel · Vortex Release |
 
 ## Try a build in the ability lab
 

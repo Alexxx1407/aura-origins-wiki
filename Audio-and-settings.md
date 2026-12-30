@@ -1,14 +1,26 @@
 # Sound, motion and injury effects
 
-**Extreme injury effects are applied each time you enter a world or join a server.** If you want to avoid graphic combat, adjust your preset after joining, before you fight. Make this change on each player’s own client.
+**Extreme injury detail requires confirmation.** For less graphic combat, choose a lighter preset before you fight. Each player controls their own view.
 
 ## Reduce or disable graphic effects
 
 1. Open **K → Settings → Blood & injuries → Blood, Injuries & Gore**.
 2. Choose **Disabled** to switch off blood effects or **Minimal** to keep a lighter visual cue. **Standard**, **Realistic** and **Extreme** provide increasing detail.
-3. Confirm your choice and return to the game. A respawn or dimension change on the same connection keeps the session setting. Recheck it after reconnecting.
+3. Confirm any warning and select **Done** to save your choice for future connections.
 
 Extreme can include exposed injuries, severed limbs, blood pools and stains. Other presets change how you see the fight. Your character can still bleed, lose mobility or need treatment. See [how to slow bleeding and treat wounds](Combat-and-copying.md#wounds-knockdowns-and-finishers).
+
+## Choose a theme and scale
+
+In **K → Settings → Interface → Theme & layout**, choose **Proscenium** for the original design or **Minimal** for a quieter interface. The editor is also under Accessibility. Switching keeps your page, shortcuts and character data.
+
+- If panels take up too much space, reduce **panel size** and leave **font size** alone. Each ranges from **50% to 150%**. Preview by dragging, adjust one point with arrows or plus and minus, or hold Shift for ten. The menu fits your Minecraft GUI scale.
+- Adjust neon, opacity, saturation, animation, decorative borders, compact spacing and blur independently. Reduced Motion takes priority. Each local player has separate preferences for each theme. **Reset both themes** returns to the Proscenium defaults.
+- **Ctrl + K** opens categories and recent pages. **Ctrl + F** finds individual settings. Try “font size” or “world boss”. In Character, switch between bars and the radar chart or expand Details.
+
+## Tune impacts and debris
+
+Open **Impact effects and camera → More options → Rubble & sound**. Turn down camera shake, impact frames, sound limits or small fragments independently. Server-controlled [moving blocks](Destruction.md#dodge-falling-debris) remain visible and can still hurt you. Reduced motion also skips the final shrink of settled blocks.
 
 ## Make combat easier to follow
 

@@ -4,6 +4,18 @@
 
 ![Wellston High and the courtyard outside the main doors](images/295/campus.jpg)
 
+## Start your storyline
+
+Open **K → Journal → Storyline → Your Journey**. The first awakening near the dorms saves your ability before the scene begins. You can skip the scene or play without following the story. In each of seven optional chapters, choose four or five goals from 66 in total, then claim the chapter reward. Recommended levels are guidance.
+
+Try guarding, dodging or saving an injured teammate on the way to your first challenge. Later chapters recognize faction work, [raid parties](Parties-and-raids.md), mutations and aura fragments. **Faction Storylines** adds 18 chapters with 103 objective choices. A Safe House volunteer can help patients and bring teammates home. A student can resolve incidents and compete for Royal seats.
+
+## Daily and weekly rewards
+
+- **Daily** objectives refresh at Minecraft sunrise. **This week** normally resets on Overworld days 7, 14, 21 and so on. Sleeping through the night advances the clock.
+- Storyline dailies give 4–9 rounds and a Field Service Kit. Weeklies give 16–36 rounds, an Armory Service Kit and a 2× Skill Mastery Totem. [Use a kit](Arsenal.md#training-and-repairs) with your weapon stowed.
+- **Fresh Start Totem** restarts your personal daily and weekly cycles, timers and active play counter. Claim pending rewards first. Use the totem while standing, then sneak and use it again within five seconds. The main story stays intact.
+
 ## Find a quest and follow the GPS
 
 1. Open **K → Journal → Quests → All Quests**. Filter by the reward you want or search by contact, quest name or objective.
@@ -69,13 +81,27 @@ For an occupied seat, open the holder's profile and win a scoring **Challenge fo
 
 Only the current pair fights. Bouts are nonlethal. Healing support can activate Healing, stand within three blocks of an injured teammate and choose **Treat teammate** between rounds. Other students can **Spectate**. During a match, press **]** to cycle the scoreboard and **Shift + ]** to open Turf Wars with the default bindings.
 
+## Talk to a resident
+
+Right-click someone you know and open **Other topics**. Try **How’s your day?** while they’re on shift, in class or recovering from an injury. Choose **Ask me something** to let them lead. A friend may remember a snack you shared or a time you stood up for them. That same resident can be a rival to another player on your server.
+
+Look for changes in facial expressions, body language and clothing as a resident’s mood, activity or the weather changes. For your own clothes, use **Wardrobe → Atelier** or open the closet at home. Rotate the preview before buying. Outfits are cosmetic and uniform requirements still apply.
+
 ## After school
 
 - **Read the news.** Pick up the latest Wellston Daily from the public box by the school or open **K → Journal → Daily Newspaper**. Search past issues by name, faction or event.
-- **Find a home.** In **K → World → Home**, browse properties by district and choose **Route home** to inspect one. Owners can rearrange furnishings, manage guest keys and collect home deliveries.
+- **Find a home.** In **K → Journal → Home**, browse properties by district and choose **Route home** to inspect one. Owners can rearrange furnishings, manage guest keys and collect home deliveries.
 - **Explore the city.** Open **World → Casinos** for a route to the door or **World → Server rankings** to compare players. Check **Journal → Social journal** for your contacts.
 - **Check the consequences.** Witnesses can report crimes. The [Authorities](Factions.md#wanted-players-and-public-reputation) use sightings to look for wanted players. A newspaper story and a live sighting are different kinds of information.
 
 ![School rankings and the Turf Wars report in the Wellston Daily](images/295/news.jpg)
+
+## Play at Royal Fortune
+
+Use in-game credits only. Check the game guide and odds before choosing a stake. Right-click a cabinet or the middle of a table, enter your stake and press **ARM**. Pick a lit control and use the gold action to play. Back out before committing to cancel without charge.
+
+Ten public games and fourteen lounge games use physical displays. Each poker player sees their own hand. Spectators can sneak and interact to applaud. Eligible finishes, variety challenges and milestones earn Casino Tokens and VIP reputation. Seven permanent ranks unlock suits and lounges.
+
+At the boutique, exchange Casino Tokens for weapons, mutations, totems or vanity items. Tokens cannot be wagered or converted into credits.
 
 [Wiki home](README.md) · [Factions](Factions.md) · [Parties and raids](Parties-and-raids.md)

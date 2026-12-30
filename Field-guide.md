@@ -45,3 +45,25 @@ Compare the beam with the opening of a charged crescent. Aim with the crosshair 
 ![City streets at moonrise](images/295/evening.jpg)
 
 [School requests and rankings](Wellston.md) · [Careers and cases](Factions.md) · [Raid directory](Parties-and-raids.md#all-36-raids)
+
+## Three strikes on stone
+
+These 3.4.0 NeoForge captures use the same material. Compare how [different abilities shape an impact](Destruction.md#read-the-marks).
+
+### Lightning
+
+![Lightning scattering splinters in branching paths](images/340/lightning.png)
+
+Look for several paths away from the contact point. Stand clear of the branches.
+
+### Flame Claw
+
+![Flame Claw throwing glowing cinders across stone](images/340/flame_claw.png)
+
+The cinders rise above the cut as heavier pieces fall back.
+
+### Hydrofreeze
+
+![Hydrofreeze scattering sharp fragments on a stone platform](images/340/hydrofreeze.png)
+
+Watch for the pointed shards around the impact. A fragment can look like a crystal and still carry the stone texture.

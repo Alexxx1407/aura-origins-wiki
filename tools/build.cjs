@@ -23,7 +23,7 @@ const topics = [
   [
     "Abilities",
     "Ability directory",
-    "Compare 36 families, six skill slots and 17 alternate sets."
+    "Compare 36 families, specializations, alternate moves and skill slots."
   ],
   [
     "Combat-and-copying",
@@ -31,14 +31,19 @@ const topics = [
     "Catch an incoming shot, place a barrier or combine copied powers."
   ],
   [
+    "Destruction",
+    "Destruction and debris",
+    "Read the impact, dodge falling blocks and learn how crews rebuild."
+  ],
+  [
     "Progression",
     "Progression and rewards",
-    "Understand mastery, awakening, token odds and the Battle Pass."
+    "Compare variants, mastery bonuses, prestige and roll probabilities."
   ],
   [
     "Wellston",
     "Life at Wellston",
-    "Track a request, challenge a Royal or enter a Turf War."
+    "Explore your storyline, school life, casino tables and housing."
   ],
   [
     "Factions",
@@ -53,7 +58,7 @@ const topics = [
   [
     "Arsenal",
     "Arsenal",
-    "Find weapon drops, compare passives and unlock faction gear."
+    "Equip a gun and a melee weapon, buy ammunition and repair your loadout."
   ],
   [
     "Game-Master",
@@ -63,12 +68,17 @@ const topics = [
   [
     "Field-guide",
     "Gameplay gallery",
-    "Watch four skill demonstrations and explore the city in pictures."
+    "Watch four moves and compare three impacts on the same surface."
   ],
   [
     "Audio-and-settings",
     "Sound and accessibility",
-    "Adjust injury visuals, camera motion, cinematics and city sounds."
+    "Choose a theme, tune impact effects and adjust injury detail."
+  ],
+  [
+    "Versions",
+    "Update guide",
+    "Catch up on the changes from 3.0.0 through 3.4.1."
   ],
   [
     "Release-1.1",
@@ -90,7 +100,7 @@ function nav(current) {
   return `<nav id="main-nav" aria-label="Wiki guides"><p>Player guide</p>${item('README','Wiki home')}${topics.filter(t=>!t[0].startsWith('Release-')).map(([id,title])=>item(id,title)).join('')}</nav>`
 }
 function frame(id,title,summary,inside) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} · Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#151a2e"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} · Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="${stylesheet}"><script src="${searchIndex}" defer></script><script src="${controls}" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 2.9.5</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('https://discord.gg/URM2F8Bk7P','Discord')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} · Aura Origins Wiki</title><meta name="description" content="${escape(summary)}"><meta name="theme-color" content="#151a2e"><link rel="canonical" href="${site}${id==='README'?'':page(id)}"><meta property="og:title" content="${escape(title)} · Aura Origins"><meta property="og:description" content="${escape(summary)}"><meta property="og:image" content="${site}images/295/campus.jpg"><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="${stylesheet}"><script src="${searchIndex}" defer></script><script src="${controls}" defer></script></head><body class="${id==='README'?'home':'guide'}"><a class="skip" href="#content">Skip to content</a>${top}${inside}<footer><div><span>Aura Origins <i> / </i> 3.4.1</span><span>A Minecraft fan project inspired by <em>unOrdinary</em> by uru-chan.</span>${a(repository,'Wiki on GitHub')} ${a('Release-1.1.html','Archive')}</div></footer></body></html>`
 }
 function home() {
   const section = id => topics.find(r=>r[0]===id)
@@ -106,16 +116,16 @@ function home() {
     feature('Factions','images/295/daily.jpg','05 · Reputation','A student checks the news outside school'),
     feature('Arsenal','images/295/aegis.jpg','06 · Equipment','Sovereign Aegis in the weapon viewer'),
   ].join('')
-  const refs=['Game-Master','Progression','Audio-and-settings','Field-guide'].map(id=>{
+  const refs=['Game-Master','Progression','Audio-and-settings','Field-guide','Destruction','Versions'].map(id=>{
     const [,title,desc]=section(id)
     return '<a class="reference" href="'+page(id)+'"><div><h3>'+escape(title)+'</h3><p>'+escape(desc)+'</p></div>'+arrow+'</a>'
   }).join('')
-  return frame('README','Player wiki','Explore Wellston in Aura Origins 2.9.5. Find moves, raid fragments, faction ranks and weapons for Minecraft 1.21.1.',
-    nav('README')+'<main id="content" class="home-content"><section class="hero"><div class="hero-text"><div class="eyebrow">Player wiki <span> / </span> 2.9.5</div><h1><img src="images/295/crest.png" alt="Aura Origins"></h1><p>Start at level 0.1. Learn your first move, challenge a Royal or take your friends into a raid.</p><div class="hero-actions"><a class="start" href="Getting-started.html">Start playing '+arrow+'</a><a class="community-link" href="https://www.curseforge.com/minecraft/mc-mods/aura-origins/files/all">Get the mod</a></div><small>Minecraft Java 1.21.1 <span>·</span> Fabric and NeoForge</small></div><figure><img src="images/295/corridor.jpg" alt="Two students face off in the hallway, from the Aura Origins title screen"></figure></section>'+
+  return frame('README','Player wiki','Explore Wellston in Aura Origins 3.4.1. Find moves, raid fragments, faction ranks and weapons for Minecraft 1.21.1.',
+    nav('README')+'<main id="content" class="home-content"><section class="hero"><div class="hero-text"><div class="eyebrow">Player wiki <span> / </span> 3.4.1</div><h1><img src="images/295/crest.png" alt="Aura Origins"></h1><p>Start at level 0.1. Learn your first move, challenge a Royal or take your friends into a raid.</p><div class="hero-actions"><a class="start" href="Getting-started.html">Start playing '+arrow+'</a><a class="community-link" href="https://www.curseforge.com/minecraft/mc-mods/aura-origins/files/all">Get the mod</a></div><small>Minecraft Java 1.21.1 <span>·</span> Fabric and NeoForge</small></div><figure><img src="images/295/corridor.jpg" alt="Two students face off in the hallway, from the Aura Origins title screen"></figure></section>'+
+    '<section class="shelf feature295"><div><span class="tag">What’s new · 3.4.1</span><h2>After the impact</h2><p>Rubble now stays where it lands for about five seconds. Blood pools spread more smoothly, and repair crews can find a way around bystanders.</p><a href="Versions.html">Read recent changes '+arrow+'</a><br><a href="Destruction.html">Explore destruction &amp; debris '+arrow+'</a></div><a href="Destruction.html"><img src="images/340/lightning.png" alt="Lightning strikes a stone platform in Aura Origins"></a></section>'+
     '<div class="shortcuts"><strong>Quick answers</strong><a href="Factions.html#how-to-join-ember">Join EMBER</a><a href="Wellston.html#become-king-queen-jack-or-ace">Become King</a><a href="Parties-and-raids.html#all-36-raids">Find a fragment</a><a href="Arsenal.html#where-weapons-drop">Weapon odds</a><a href="Audio-and-settings.html#reduce-or-disable-graphic-effects">Reduce gore</a></div>'+
     '<section class="shelf"><h2>Explore the game</h2><div class="cards">'+main+'</div></section>'+
-    '<section class="shelf feature295"><div><span class="tag">New in 2.9.5</span><h2>Watch the return cut</h2><p>Zirian’s first crescent misses. You step back into the lane. The same blade is already heading your way.</p><a href="Abilities.html#playing-crescent-slash">Learn Crescent Slash '+arrow+'</a></div>'+clip('tidal-return','Tidal Return on the demonstration court')+'</section>'+
-    '<section class="shelf ref"><h2>Player handbook</h2><div class="references">'+refs+'</div></section><p class="endnote">Extreme injury effects reset on each connection. <a href="Audio-and-settings.html">Review your settings</a> before fighting.</p></main>')
+    '<section class="shelf ref"><h2>Player handbook</h2><div class="references">'+refs+'</div></section><p class="endnote">Extreme injury detail requires confirmation. <a href="Audio-and-settings.html">Review your settings</a> before fighting.</p></main>')
 }
 function clip(id,alt) {
   const src='media/295/'+id
@@ -124,7 +134,7 @@ function clip(id,alt) {
 async function build() {
   const articles = []
   const {marked} = await import(pathToFileURL(require.resolve('marked')).href)
-  const index = [{title:'Wiki home',section:'',text:'Aura Origins 2.9.5 player wiki',url:'index.html'}]
+  const index = [{title:'Wiki home',section:'',text:'Aura Origins 3.4.1 player wiki',url:'index.html'}]
   for (const [id,title,description] of topics) {
     const md = fs.readFileSync(path.join(root,id+'.md'),'utf8')
     let html = marked.parse(md).replace(/<h1[^>]*>[\s\S]*?<\/h1>/,'').replace(/<p><a href="README\.md">Wiki home<\/a> · <a[^>]+>[^<]+<\/a><\/p>/,'')
@@ -160,10 +170,24 @@ async function build() {
       })
     }
     if(['Parties-and-raids','Arsenal'].includes(id)){
-      html=html.replace(/<tr>([\s\S]*?)<\/tr>/g,(row,content)=>{
-        const cells=[...content.matchAll(/<td>([\s\S]*?)<\/td>/g)].map(r=>r[1])
+      let currentSection=''
+      html=html.replace(/<h[23] id="([^"]+)">[\s\S]*?<\/h[23]>|<tr>([\s\S]*?)<\/tr>/g,(row,section,content)=>{
+        if(section){currentSection=section;return row}
+        const cells=[...content.matchAll(/<td(?: [^>]*)?>([\s\S]*?)<\/td>/g)].map(r=>r[1])
         const raid=id==='Parties-and-raids'
-        if(raid?cells.length!==4:cells.length!==3)return row
+        if(raid && (cells.length!==4 || currentSection==='compare-rewards-before-entering'))return row
+        // Factory rows list the base model followed by a set of fixed builds.
+        if(!raid && currentSection==='factory-builds' && cells.length===2){
+          const model=plain(cells[0])
+          const anchor='builds-'+slug(model)
+          if(ids.has(anchor))return row
+          ids.add(anchor)
+          const builds=plain(cells[1]).split(', ')
+          const prefix=model==='HK MP5A5'?'MP5A5':model
+          for(const name of builds)index.push({title:prefix+' '+name,section:'Factory builds',text:model+' · '+builds.join(', '),url:page(id)+'#'+anchor})
+          return row.replace('<tr>', '<tr id="'+anchor+'">')
+        }
+        if(!raid && cells.length<3)return row
         const title=raid?plain(cells[0]):plain(cells.join(' ').match(/<strong>([^<]+)<\/strong>/)?.[1]||'')
         if(!title||raid&&/^\d+$/.test(title))return row
         const anchor=(raid?'raid-':'weapon-')+slug(title)

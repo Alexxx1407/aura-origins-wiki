@@ -27,6 +27,12 @@ Look for **Crescent Slash** fragments, the **Returning Arc** badge and **Crescen
 
 ![Zirian outside Wellston High in a staged 2.9.5 portrait](images/295/zirian.jpg)
 
+## Approach without raising the alarm
+
+Check the plan number beside the location. Each trial has **150 layouts** combining ten room arrangements, five entrances and three flanking routes. The boundaries stay locked overhead. New guards, captives and bosses need at least **12 blocks** of clearance from every active player. An arrival in front of you also needs solid cover. Standing on a marker can delay an arrival or move it to another safe spot.
+
+Crouch and use corners to break sight. Sprinting draws attention. Guards can share alerts and search your last known location. A suppressed shot can be heard up to **5 blocks** away in open space, compared with **28** for an unsuppressed shot. Nearby impacts can still alert a guard. Walls muffle sound.
+
 ## All 36 raids
 
 Use the boss name to find your fight, or the fragment name if you're working toward a specific ability. **Eye Station**, **Skywire Array** and **Free Fall** each award research for a different power than the one the boss uses.
@@ -86,20 +92,28 @@ Use the boss name to find your fight, or the fragment name if you're working tow
 
 Contribute damage, effective aid, shielding or objective actions. Each eligible participant earns a personal payout and credit toward their own [faction](Factions.md). The summary keeps sealed case contents hidden. Check **Activities → Cases** to open and claim cases that went to your inbox. **Drop rates** shows possible rewards. Use **Aura Legacy** to inspect your fragment progress.
 
-| Difficulty | Base weapon roll | With Double Luck |
-| --- | ---: | ---: |
-| Story | 4% | 8% |
-| Standard | 6% | 12% |
-| Veteran | 8% | 16% |
-| Nightmare | 10% | 20% |
+### Compare rewards before entering
 
-A successful roll can add **one** eligible unowned [weapon](Arsenal.md) directly to the locker. You can miss out if you already own everything in the rolled rarity range. World bosses use a 5% base roll, rising to 10% with Double Luck.
+Open the reward preview for your own odds. These are **base chances per eligible player**, before personal modifiers. A named Signature Totem is tied to the specific encounter. A standard Variant Totem rerolls your natural ability's variant and can still give Original.
 
-Choose **Return now** or **Stay here** individually. To leave later, use the room terminal or reopen the raid menu. The 20-second raid cooldown applies across trials.
+| Encounter | Variant Totem | Named Signature Totem | Points if no Variant Totem drops |
+| --- | ---: | ---: | ---: |
+| Story | 4% | 0.06% | 1 |
+| Standard | 7% | 0.12% | 2 |
+| Veteran | 10% | 0.24% | 3 |
+| Nightmare | 15% | 0.45% | 4 |
+| Regular World Boss | 10% | 0.30% | 2 |
+| Rare or amplified World Boss | 20% | 0.75% | 5 |
+
+At **100 points** the standard totem is guaranteed. A standard encounter drop resets that counter. Optional Signature guarantees track each character separately, normally at **1,000 points**. Server rules, encounter modifiers, guarantees and eligible luck can change your personal odds. Copies and ordinary kills cannot pay encounter rewards. See [progression](Progression.md) for what each totem does.
+
+[Weapons and ammunition](Arsenal.md#where-weapons-drop) roll separately. Eligible clears also give one personal chance at a rare Luck Totem. Existing luck and extra cases cannot boost that roll.
+
+Choose **Return now** or **Stay here** individually. To leave later, use the room terminal or reopen the raid menu. The 5-second raid cooldown applies across trials.
 
 ## Named boss chambers
 
-Open **Activities → World bosses → Ready**. Inspect **Combat**, **Equipment**, **Totems & loot** and **Rivalry** before selecting **Challenge**. These fights are lethal.
+Open **Activities → World bosses → Ready**. A natural encounter appears when its chamber, decorations and exit are ready. Inspect **Combat**, **Equipment**, **Totems & loot** and **Rivalry** before selecting **Challenge**. These fights are lethal.
 
 Choose **Enter solo** or have the party leader choose **Enter with party**. Each available teammate has a short invitation window of about 15 seconds. Choose **Join** to teleport. Put away any item held on your inventory cursor first. If you see **Set up party**, check that you're leading a party with a teammate ready to travel.
 
